@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="sb_loadPrompt" text="Bedorven baal laden" />
+        <text name="sb_loaded" text="Bedorven baal geladen: +%d l mest" />
+        <text name="sb_full" text="De strooier is vol" />
+        <text name="sb_loadedDrop" text="Bedorven baal in de strooier geladen" />
+        <text name="sb_title" text="Bedorven balen recycler" />
+        <text name="sb_enabled" text="Balenverval" />
+        <text name="sb_days" text="Dagen tot volledig bedorven" />
+        <text name="sb_chance" text="Kans op schimmel: %s" />
+        <text name="sb_enabled_tt" text="Schakelt het bederven van balen in of uit." />
+        <text name="sb_days_tt" text="Speldagen vanaf de eerste regen tot de baal helemaal bedorven is." />
+        <text name="sb_chance_tt" text="Kans dat een baal van dit type na de eerste regen gaat schimmelen." />
+    </texts>
+</l10n>

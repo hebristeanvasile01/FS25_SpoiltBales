@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="sb_loadPrompt" text="상한 베일 싣기" />
+        <text name="sb_loaded" text="상한 베일 적재: 퇴비 +%d L" />
+        <text name="sb_full" text="살포기가 가득 찼습니다" />
+        <text name="sb_loadedDrop" text="상한 베일을 살포기에 실었습니다" />
+        <text name="sb_title" text="상한 베일 재활용" />
+        <text name="sb_enabled" text="베일 부패" />
+        <text name="sb_days" text="완전히 상할 때까지 일수" />
+        <text name="sb_chance" text="곰팡이 확률: %s" />
+        <text name="sb_enabled_tt" text="베일 부패를 켜거나 끕니다." />
+        <text name="sb_days_tt" text="첫 비가 내린 때부터 베일이 완전히 상할 때까지의 게임 내 일수." />
+        <text name="sb_chance_tt" text="이 종류의 베일이 첫 비가 온 뒤 곰팡이가 피기 시작할 확률." />
+    </texts>
+</l10n>

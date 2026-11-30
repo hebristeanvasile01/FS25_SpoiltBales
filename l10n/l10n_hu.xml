@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="sb_loadPrompt" text="Romlott bála berakása" />
+        <text name="sb_loaded" text="Romlott bála berakva: +%d l trágya" />
+        <text name="sb_full" text="A szóró tele van" />
+        <text name="sb_loadedDrop" text="Romlott bála a szóróba rakva" />
+        <text name="sb_title" text="Romlott bálák újrahasznosítása" />
+        <text name="sb_enabled" text="Bálaromlás" />
+        <text name="sb_days" text="Napok a teljes megromlásig" />
+        <text name="sb_chance" text="Penészesedés esélye: %s" />
+        <text name="sb_enabled_tt" text="Be- vagy kikapcsolja a bálák romlását." />
+        <text name="sb_days_tt" text="Játéknapok az első esőtől a bála teljes megromlásáig." />
+        <text name="sb_chance_tt" text="Az esély, hogy az ilyen típusú bála az első eső után penészedni kezd." />
+    </texts>
+</l10n>

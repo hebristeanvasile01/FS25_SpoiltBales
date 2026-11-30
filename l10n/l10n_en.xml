@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="sb_loadPrompt" text="Load spoilt bale" />
+        <text name="sb_loaded" text="Spoilt bale loaded: +%d l manure" />
+        <text name="sb_full" text="Spreader is full" />
+        <text name="sb_loadedDrop" text="Spoilt bale loaded into the spreader" />
+        <text name="sb_title" text="Spoilt Bales Recycler" />
+        <text name="sb_enabled" text="Bale spoiling" />
+        <text name="sb_days" text="Days until fully spoilt" />
+        <text name="sb_chance" text="Mold chance: %s" />
+        <text name="sb_enabled_tt" text="Turns bale spoiling on or off." />
+        <text name="sb_days_tt" text="Game days from the first rain until the bale is completely spoilt." />
+        <text name="sb_chance_tt" text="Chance that a bale of this type starts to mold after the first rain." />
+    </texts>
+</l10n>

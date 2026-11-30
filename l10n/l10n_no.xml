@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="sb_loadPrompt" text="Last bedervet ball" />
+        <text name="sb_loaded" text="Bedervet ball lastet: +%d l gjødsel" />
+        <text name="sb_full" text="Spreder er full" />
+        <text name="sb_loadedDrop" text="Bedervet ball lastet i spreder" />
+        <text name="sb_title" text="Gjenvinning av bedervede baller" />
+        <text name="sb_enabled" text="Forfall av baller" />
+        <text name="sb_days" text="Dager til helt bedervet" />
+        <text name="sb_chance" text="Muggsjanse: %s" />
+        <text name="sb_enabled_tt" text="Slår forfall av baller av eller på." />
+        <text name="sb_days_tt" text="Spilldager fra det første regnet til ballen er helt bedervet." />
+        <text name="sb_chance_tt" text="Sjansen for at en ball av denne typen begynner å mugne etter det første regnet." />
+    </texts>
+</l10n>

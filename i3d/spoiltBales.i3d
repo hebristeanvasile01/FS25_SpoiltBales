@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="spoiltBales.i3d" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Editor 64bit" version="10.0.14"/>
+  </Asset>
+
+  <Files>
+    <File fileId="7" filename="$data/objects/bales/netWrapDefault_diffuse.dds"/>
+    <File fileId="8" filename="$data/objects/bales/netWrapDefault_normal.dds"/>
+    <File fileId="10" filename="$data/objects/bales/roundbales/roundbale125/bale_alpha.dds"/>
+    <File fileId="4" filename="$data/objects/bales/roundbales/roundbale125/bale_normal.dds"/>
+    <File fileId="2" filename="$data/objects/bales/roundbales/roundbale125/fillTypes/shared_normal.dds"/>
+    <File fileId="16" filename="$data/objects/bales/squarebales/squarebale240/bale_alpha.dds"/>
+    <File fileId="14" filename="$data/objects/bales/squarebales/squarebale240/fillTypes/shared_normal.dds"/>
+    <File fileId="5" filename="$data/objects/bales/wrapDefault_diffuse.dds"/>
+    <File fileId="6" filename="$data/objects/bales/wrapDefault_normal.dds"/>
+    <File fileId="3" filename="$data/shaders/wrapBaleShader.xml"/>
+    <File fileId="15" filename="$data/shared/default_normal.dds"/>
+    <File fileId="1" filename="../textures/spoilt_round_A_diffuse.dds"/>
+    <File fileId="11" filename="../textures/spoilt_round_B_diffuse.dds"/>
+    <File fileId="12" filename="../textures/spoilt_round_F_diffuse.dds"/>
+    <File fileId="13" filename="../textures/spoilt_square_A_diffuse.dds"/>
+    <File fileId="17" filename="../textures/spoilt_square_B_diffuse.dds"/>
+    <File fileId="18" filename="../textures/spoilt_square_F_diffuse.dds"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="spoilt_round_A_alpha" materialId="6" customShaderId="3" customShaderVariation="alphaMesh">
+      <Texture fileId="1"/>
+      <Normalmap fileId="2"/>
+      <Custommap name="alphaMap" fileId="10"/>
+      <Custommap name="baleNormalMap" fileId="4"/>
+      <Custommap name="wrapDiffuseMap" fileId="5"/>
+      <Custommap name="wrapNormalMap" fileId="6"/>
+      <Custommap name="netWrapDiffuseMap" fileId="7"/>
+      <Custommap name="netWrapNormalMap" fileId="8"/>
+    </Material>
+    <Material name="spoilt_round_A_main" materialId="5" customShaderId="3">
+      <Texture fileId="1"/>
+      <Normalmap fileId="2"/>
+      <Custommap name="baleNormalMap" fileId="4"/>
+      <Custommap name="wrapDiffuseMap" fileId="5"/>
+      <Custommap name="wrapNormalMap" fileId="6"/>
+      <Custommap name="netWrapDiffuseMap" fileId="7"/>
+      <Custommap name="netWrapNormalMap" fileId="8"/>
+    </Material>
+    <Material name="spoilt_round_B_alpha" materialId="8" customShaderId="3" customShaderVariation="alphaMesh">
+      <Texture fileId="11"/>
+      <Normalmap fileId="2"/>
+      <Custommap name="alphaMap" fileId="10"/>
+      <Custommap name="baleNormalMap" fileId="4"/>
+      <Custommap name="wrapDiffuseMap" fileId="5"/>
+      <Custommap name="wrapNormalMap" fileId="6"/>
+      <Custommap name="netWrapDiffuseMap" fileId="7"/>
+      <Custommap name="netWrapNormalMap" fileId="8"/>
+    </Material>
+    <Material name="spoilt_round_B_main" materialId="7" customShaderId="3">
+      <Texture fileId="11"/>
+      <Normalmap fileId="2"/>
+      <Custommap name="baleNormalMap" fileId="4"/>
+      <Custommap name="wrapDiffuseMap" fileId="5"/>
+      <Custommap name="wrapNormalMap" fileId="6"/>
+      <Custommap name="netWrapDiffuseMap" fileId="7"/>
+      <Custommap name="netWrapNormalMap" fileId="8"/>
+    </Material>
+    <Material name="spoilt_round_F_alpha" materialId="10" customShaderId="3" customShaderVariation="alphaMesh">
+      <Texture fileId="12"/>
+      <Normalmap fileId="2"/>
+      <Custommap name="alphaMap" fileId="10"/>
+      <Custommap name="baleNormalMap" fileId="4"/>
+      <Custommap name="wrapDiffuseMap" fileId="5"/>
+      <Custommap name="wrapNormalMap" fileId="6"/>
+      <Custommap name="netWrapDiffuseMap" fileId="7"/>
+      <Custommap name="netWrapNormalMap" fileId="8"/>
+    </Material>
+    <Material name="spoilt_round_F_main" materialId="9" customShaderId="3">
+      <Texture fileId="12"/>
+      <Normalmap fileId="2"/>
+      <Custommap name="baleNormalMap" fileId="4"/>
+      <Custommap name="wrapDiffuseMap" fileId="5"/>
+      <Custommap name="wrapNormalMap" fileId="6"/>
+      <Custommap name="netWrapDiffuseMap" fileId="7"/>
+      <Custommap name="netWrapNormalMap" fileId="8"/>
+    </Material>
+    <Material name="spoilt_square_A_alpha" materialId="12" customShaderId="3" customShaderVariation="alphaMesh">
+      <Texture fileId="13"/>
+      <Normalmap fileId="14"/>
+      <Custommap name="alphaMap" fileId="16"/>
+      <Custommap name="baleNormalMap" fileId="15"/>
+      <Custommap name="wrapDiffuseMap" fileId="5"/>
+      <Custommap name="wrapNormalMap" fileId="6"/>
+      <Custommap name="netWrapDiffuseMap" fileId="7"/>
+      <Custommap name="netWrapNormalMap" fileId="8"/>
+    </Material>
+    <Material name="spoilt_square_A_main" materialId="11" customShaderId="3">
+      <Texture fileId="13"/>
+      <Normalmap fileId="14"/>
+      <Custommap name="baleNormalMap" fileId="15"/>
+      <Custommap name="wrapDiffuseMap" fileId="5"/>
+      <Custommap name="wrapNormalMap" fileId="6"/>
+      <Custommap name="netWrapDiffuseMap" fileId="7"/>
+      <Custommap name="netWrapNormalMap" fileId="8"/>
+    </Material>
+    <Material name="spoilt_square_B_alpha" materialId="14" customShaderId="3" customShaderVariation="alphaMesh">
+      <Texture fileId="17"/>
+      <Normalmap fileId="14"/>
+      <Custommap name="alphaMap" fileId="16"/>
+      <Custommap name="baleNormalMap" fileId="15"/>
+      <Custommap name="wrapDiffuseMap" fileId="5"/>
+      <Custommap name="wrapNormalMap" fileId="6"/>
+      <Custommap name="netWrapDiffuseMap" fileId="7"/>
+      <Custommap name="netWrapNormalMap" fileId="8"/>
+    </Material>
+    <Material name="spoilt_square_B_main" materialId="13" customShaderId="3">
+      <Texture fileId="17"/>
+      <Normalmap fileId="14"/>
+      <Custommap name="baleNormalMap" fileId="15"/>
+      <Custommap name="wrapDiffuseMap" fileId="5"/>
+      <Custommap name="wrapNormalMap" fileId="6"/>
+      <Custommap name="netWrapDiffuseMap" fileId="7"/>
+      <Custommap name="netWrapNormalMap" fileId="8"/>
+    </Material>
+    <Material name="spoilt_square_F_alpha" materialId="16" customShaderId="3" customShaderVariation="alphaMesh">
+      <Texture fileId="18"/>
+      <Normalmap fileId="14"/>
+      <Custommap name="alphaMap" fileId="16"/>
+      <Custommap name="baleNormalMap" fileId="15"/>
+      <Custommap name="wrapDiffuseMap" fileId="5"/>
+      <Custommap name="wrapNormalMap" fileId="6"/>
+      <Custommap name="netWrapDiffuseMap" fileId="7"/>
+      <Custommap name="netWrapNormalMap" fileId="8"/>
+    </Material>
+    <Material name="spoilt_square_F_main" materialId="15" customShaderId="3">
+      <Texture fileId="18"/>
+      <Normalmap fileId="14"/>
+      <Custommap name="baleNormalMap" fileId="15"/>
+      <Custommap name="wrapDiffuseMap" fileId="5"/>
+      <Custommap name="wrapNormalMap" fileId="6"/>
+      <Custommap name="netWrapDiffuseMap" fileId="7"/>
+      <Custommap name="netWrapNormalMap" fileId="8"/>
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="spoiltBales.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <TransformGroup name="spoiltBales" nodeId="30">
+      <Shape name="spoilt_round_A_main" translation="1 0 0" shapeId="1" nodeId="31" castsShadows="false" receiveShadows="false" materialIds="5"/>
+      <Shape name="spoilt_round_A_alpha" translation="2 0 0" shapeId="1" nodeId="32" castsShadows="false" receiveShadows="false" materialIds="6"/>
+      <Shape name="spoilt_round_B_main" translation="3 0 0" shapeId="1" nodeId="33" castsShadows="false" receiveShadows="false" materialIds="7"/>
+      <Shape name="spoilt_round_B_alpha" translation="4 0 0" shapeId="1" nodeId="34" castsShadows="false" receiveShadows="false" materialIds="8"/>
+      <Shape name="spoilt_round_F_main" translation="5 0 0" shapeId="1" nodeId="35" castsShadows="false" receiveShadows="false" materialIds="9"/>
+      <Shape name="spoilt_round_F_alpha" translation="6 0 0" shapeId="1" nodeId="36" castsShadows="false" receiveShadows="false" materialIds="10"/>
+      <Shape name="spoilt_square_A_main" translation="7 0 0" shapeId="1" nodeId="37" castsShadows="false" receiveShadows="false" materialIds="11"/>
+      <Shape name="spoilt_square_A_alpha" translation="8 0 0" shapeId="1" nodeId="38" castsShadows="false" receiveShadows="false" materialIds="12"/>
+      <Shape name="spoilt_square_B_main" translation="9 0 0" shapeId="1" nodeId="39" castsShadows="false" receiveShadows="false" materialIds="13"/>
+      <Shape name="spoilt_square_B_alpha" translation="10 0 0" shapeId="1" nodeId="40" castsShadows="false" receiveShadows="false" materialIds="14"/>
+      <Shape name="spoilt_square_F_main" translation="11 0 0" shapeId="1" nodeId="41" castsShadows="false" receiveShadows="false" materialIds="15"/>
+      <Shape name="spoilt_square_F_alpha" translation="12 0 0" shapeId="1" nodeId="42" castsShadows="false" receiveShadows="false" materialIds="16"/>
+    </TransformGroup>
+  </Scene>
+
+</i3D>

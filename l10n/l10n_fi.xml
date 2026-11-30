@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="sb_loadPrompt" text="Lataa pilaantunut paali" />
+        <text name="sb_loaded" text="Pilaantunut paali ladattu: +%d l lantaa" />
+        <text name="sb_full" text="Levitin on täynnä" />
+        <text name="sb_loadedDrop" text="Pilaantunut paali ladattu levittimeen" />
+        <text name="sb_title" text="Pilaantuneiden paalien kierrätys" />
+        <text name="sb_enabled" text="Paalien pilaantuminen" />
+        <text name="sb_days" text="Päiviä täyteen pilaantumiseen" />
+        <text name="sb_chance" text="Homeen todennäköisyys: %s" />
+        <text name="sb_enabled_tt" text="Kytkee paalien pilaantumisen päälle tai pois." />
+        <text name="sb_days_tt" text="Pelipäivät ensimmäisestä sateesta siihen, kun paali on täysin pilaantunut." />
+        <text name="sb_chance_tt" text="Todennäköisyys, että tämän tyyppinen paali alkaa homehtua ensimmäisen sateen jälkeen." />
+    </texts>
+</l10n>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="sb_loadPrompt" text="Muat bal busuk" />
+        <text name="sb_loaded" text="Bal busuk dimuat: +%d l pupuk kandang" />
+        <text name="sb_full" text="Penebar penuh" />
+        <text name="sb_loadedDrop" text="Bal busuk dimuat ke penebar" />
+        <text name="sb_title" text="Daur Ulang Bal Busuk" />
+        <text name="sb_enabled" text="Pembusukan bal" />
+        <text name="sb_days" text="Hari hingga busuk sepenuhnya" />
+        <text name="sb_chance" text="Peluang jamur: %s" />
+        <text name="sb_enabled_tt" text="Mengaktifkan atau menonaktifkan pembusukan bal." />
+        <text name="sb_days_tt" text="Hari dalam game dari hujan pertama hingga bal busuk sepenuhnya." />
+        <text name="sb_chance_tt" text="Peluang bal jenis ini mulai berjamur setelah hujan pertama." />
+    </texts>
+</l10n>

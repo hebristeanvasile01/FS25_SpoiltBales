@@ -1,0 +1,609 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<modDesc descVersion="116">
+    <author>FS Modding</author>
+    <version>1.0.0.0</version>
+    <title>
+        <en>Spoilt Bales Recycler</en>
+        <de>Verdorbene Ballen Recycler</de>
+        <fr>Recyclage des balles pourries</fr>
+        <fc>Recyclage des balles pourries</fc>
+        <es>Reciclaje de pacas podridas</es>
+        <ea>Reciclaje de pacas podridas</ea>
+        <it>Riciclo balle marce</it>
+        <pt>Reciclagem de fardos podres</pt>
+        <br>Reciclagem de fardos podres</br>
+        <nl>Bedorven balen recycler</nl>
+        <pl>Recykling zepsutych balotów</pl>
+        <cs>Recyklace zkažených balíků</cs>
+        <cz>Recyklace zkažených balíků</cz>
+        <hu>Romlott bálák újrahasznosítása</hu>
+        <ro>Reciclare baloți stricați</ro>
+        <ru>Переработка испорченных тюков</ru>
+        <uk>Переробка зіпсованих тюків</uk>
+        <tr>Bozulmuş Balya Geri Dönüşümü</tr>
+        <da>Genbrug af fordærvede baller</da>
+        <no>Gjenvinning av bedervede baller</no>
+        <sv>Återvinning av förstörda balar</sv>
+        <fi>Pilaantuneiden paalien kierrätys</fi>
+        <id>Daur Ulang Bal Busuk</id>
+        <vi>Tái chế bó rơm hỏng</vi>
+        <jp>傷んだベールのリサイクル</jp>
+        <kr>상한 베일 재활용</kr>
+        <ct>腐壞草捆回收</ct>
+    </title>
+    <description>
+        <en><![CDATA[Realistic bale decay for Farming Simulator 25. Straw and hay bales left unwrapped outside slowly rot, but a spoilt bale is not wasted: it can be recycled into manure.
+
+FEATURES
+- Unwrapped bales left outside may start to mold after the first rain (random chance per bale)
+- Mold is shown with new textures in three stages until the bale is fully spoilt (7 days by default)
+- Bales under a roof and wrapped bales never spoil
+- Separate chances for straw, hay and grass bales
+- Spoilt bales are recycled into manure (reduced yield) for any manure spreader
+- No automatic pick-up: you decide when to load a bale
+
+HOW TO RECYCLE
+- Place a spoilt bale next to a manure spreader, stand close and press R when the prompt appears
+- Or lift it with a fork or telehandler and drop it above the spreader
+
+CONSOLE COMMANDS
+sbSettings
+sbOn / sbOff
+sbDays <days>
+sbChance STRAW|HAY|GRASS <0-100>
+
+Server side logic, multiplayer supported. Settings are saved in modSettings.]]></en>
+        <de><![CDATA[Realistischer Ballenverfall fuer Farming Simulator 25. Ungewickelte Stroh- und Heuballen, die draussen liegen, verrotten langsam. Ein verdorbener Ballen geht aber nicht verloren: Er kann zu Mist recycelt werden.
+
+FUNKTIONEN
+- Ungewickelte Ballen im Freien koennen nach dem ersten Regen schimmeln (Zufall pro Ballen)
+- Der Schimmel wird mit neuen Texturen in drei Stufen dargestellt, bis der Ballen ganz verdorben ist (standardmaessig 7 Tage)
+- Ballen unter einem Dach und gewickelte Ballen verderben nie
+- Getrennte Wahrscheinlichkeiten fuer Stroh-, Heu- und Grasballen
+- Verdorbene Ballen werden zu Mist recycelt (geringerer Ertrag) fuer jeden Miststreuer
+- Keine automatische Aufnahme: Du entscheidest, wann ein Ballen geladen wird
+
+SO WIRD RECYCELT
+- Verdorbenen Ballen neben einen Miststreuer legen, daneben stehen und R druecken, wenn die Anzeige erscheint
+- Oder ihn mit Gabel oder Teleskoplader anheben und ueber dem Streuer fallen lassen
+
+KONSOLENBEFEHLE
+sbSettings
+sbOn / sbOff
+sbDays <days>
+sbChance STRAW|HAY|GRASS <0-100>
+
+Serverseitige Logik, Multiplayer wird unterstuetzt. Einstellungen werden in modSettings gespeichert.]]></de>
+        <fr><![CDATA[Pourrissement réaliste des balles pour Farming Simulator 25. Les balles de paille et de foin laissées sans film à l'extérieur pourrissent lentement, mais une balle pourrie n'est pas perdue : elle peut être recyclée en fumier.
+
+FONCTIONNALITÉS
+- Les balles sans film laissées dehors peuvent moisir après la première pluie (chance aléatoire par balle)
+- La moisissure s'affiche avec de nouvelles textures en trois étapes jusqu'à ce que la balle soit entièrement pourrie (7 jours par défaut)
+- Les balles sous un toit et les balles filmées ne pourrissent jamais
+- Chances séparées pour les balles de paille, de foin et d'herbe
+- Les balles pourries sont recyclées en fumier (rendement réduit) pour tout épandeur de fumier
+- Pas de ramassage automatique : vous décidez quand charger une balle
+
+COMMENT RECYCLER
+- Posez une balle pourrie près d'un épandeur de fumier, approchez-vous et appuyez sur R quand l'indication apparaît
+- Ou soulevez-la avec une fourche ou un télescopique et lâchez-la au-dessus de l'épandeur
+
+COMMANDES DE CONSOLE
+sbSettings
+sbOn / sbOff
+sbDays <days>
+sbChance STRAW|HAY|GRASS <0-100>
+
+Logique côté serveur, multijoueur pris en charge. Les réglages sont enregistrés dans modSettings.]]></fr>
+        <fc><![CDATA[Pourrissement réaliste des balles pour Farming Simulator 25. Les balles de paille et de foin laissées sans film à l'extérieur pourrissent lentement, mais une balle pourrie n'est pas perdue : elle peut être recyclée en fumier.
+
+FONCTIONNALITÉS
+- Les balles sans film laissées dehors peuvent moisir après la première pluie (chance aléatoire par balle)
+- La moisissure s'affiche avec de nouvelles textures en trois étapes jusqu'à ce que la balle soit entièrement pourrie (7 jours par défaut)
+- Les balles sous un toit et les balles filmées ne pourrissent jamais
+- Chances séparées pour les balles de paille, de foin et d'herbe
+- Les balles pourries sont recyclées en fumier (rendement réduit) pour tout épandeur de fumier
+- Pas de ramassage automatique : vous décidez quand charger une balle
+
+COMMENT RECYCLER
+- Posez une balle pourrie près d'un épandeur de fumier, approchez-vous et appuyez sur R quand l'indication apparaît
+- Ou soulevez-la avec une fourche ou un télescopique et lâchez-la au-dessus de l'épandeur
+
+COMMANDES DE CONSOLE
+sbSettings
+sbOn / sbOff
+sbDays <days>
+sbChance STRAW|HAY|GRASS <0-100>
+
+Logique côté serveur, multijoueur pris en charge. Les réglages sont enregistrés dans modSettings.]]></fc>
+        <es><![CDATA[Deterioro realista de pacas para Farming Simulator 25. Las pacas de paja y heno sin envolver que se dejan al aire libre se pudren poco a poco, pero una paca podrida no se desperdicia: puede reciclarse como estiércol.
+
+CARACTERÍSTICAS
+- Las pacas sin envolver dejadas fuera pueden enmohecerse tras la primera lluvia (probabilidad aleatoria por paca)
+- El moho se muestra con nuevas texturas en tres fases hasta que la paca está totalmente podrida (7 días por defecto)
+- Las pacas bajo techo y las envueltas nunca se pudren
+- Probabilidades independientes para pacas de paja, heno y hierba
+- Las pacas podridas se reciclan en estiércol (rendimiento reducido) para cualquier esparcidor de estiércol
+- Sin recogida automática: tú decides cuándo cargar una paca
+
+CÓMO RECICLAR
+- Coloca una paca podrida junto a un esparcidor de estiércol, acércate y pulsa R cuando aparezca el aviso
+- O levántala con una horquilla o telescópica y suéltala sobre el esparcidor
+
+COMANDOS DE CONSOLA
+sbSettings
+sbOn / sbOff
+sbDays <days>
+sbChance STRAW|HAY|GRASS <0-100>
+
+Lógica del lado del servidor, multijugador compatible. Los ajustes se guardan en modSettings.]]></es>
+        <ea><![CDATA[Deterioro realista de pacas para Farming Simulator 25. Las pacas de paja y heno sin envolver que se dejan al aire libre se pudren poco a poco, pero una paca podrida no se desperdicia: puede reciclarse como estiércol.
+
+CARACTERÍSTICAS
+- Las pacas sin envolver dejadas fuera pueden enmohecerse tras la primera lluvia (probabilidad aleatoria por paca)
+- El moho se muestra con nuevas texturas en tres fases hasta que la paca está totalmente podrida (7 días por defecto)
+- Las pacas bajo techo y las envueltas nunca se pudren
+- Probabilidades independientes para pacas de paja, heno y hierba
+- Las pacas podridas se reciclan en estiércol (rendimiento reducido) para cualquier esparcidor de estiércol
+- Sin recogida automática: tú decides cuándo cargar una paca
+
+CÓMO RECICLAR
+- Coloca una paca podrida junto a un esparcidor de estiércol, acércate y pulsa R cuando aparezca el aviso
+- O levántala con una horquilla o telescópica y suéltala sobre el esparcidor
+
+COMANDOS DE CONSOLA
+sbSettings
+sbOn / sbOff
+sbDays <days>
+sbChance STRAW|HAY|GRASS <0-100>
+
+Lógica del lado del servidor, multijugador compatible. Los ajustes se guardan en modSettings.]]></ea>
+        <it><![CDATA[Deterioramento realistico delle balle per Farming Simulator 25. Le balle di paglia e fieno lasciate senza rivestimento all'aperto marciscono lentamente, ma una balla marcia non va sprecata: può essere riciclata in letame.
+
+CARATTERISTICHE
+- Le balle non avvolte lasciate all'aperto possono ammuffire dopo la prima pioggia (probabilità casuale per balla)
+- La muffa è mostrata con nuove texture in tre fasi finché la balla è completamente marcia (7 giorni di default)
+- Le balle sotto un tetto e quelle avvolte non marciscono mai
+- Probabilità separate per balle di paglia, fieno ed erba
+- Le balle marce vengono riciclate in letame (resa ridotta) per qualsiasi spandiletame
+- Nessun raccolto automatico: decidi tu quando caricare una balla
+
+COME RICICLARE
+- Metti una balla marcia accanto a uno spandiletame, avvicinati e premi R quando compare l'indicazione
+- Oppure sollevala con una forca o un telescopico e lasciala cadere sopra lo spandiletame
+
+COMANDI DELLA CONSOLE
+sbSettings
+sbOn / sbOff
+sbDays <days>
+sbChance STRAW|HAY|GRASS <0-100>
+
+Logica lato server, multiplayer supportato. Le impostazioni sono salvate in modSettings.]]></it>
+        <pt><![CDATA[Deterioração realista de fardos para Farming Simulator 25. Os fardos de palha e feno sem película deixados ao ar livre apodrecem lentamente, mas um fardo podre não é desperdiçado: pode ser reciclado em estrume.
+
+FUNCIONALIDADES
+- Os fardos sem película deixados ao ar livre podem criar bolor depois da primeira chuva (probabilidade aleatória por fardo)
+- O bolor é mostrado com novas texturas em três fases até o fardo estar totalmente podre (7 dias por predefinição)
+- Os fardos debaixo de um telhado e os embalados nunca apodrecem
+- Probabilidades separadas para fardos de palha, feno e erva
+- Os fardos podres são reciclados em estrume (rendimento reduzido) para qualquer espalhador de estrume
+- Sem recolha automática: tu decides quando carregar um fardo
+
+COMO RECICLAR
+- Coloca um fardo podre junto a um espalhador de estrume, aproxima-te e prime R quando aparecer o aviso
+- Ou levanta-o com um garfo ou telescópica e larga-o por cima do espalhador
+
+COMANDOS DA CONSOLA
+sbSettings
+sbOn / sbOff
+sbDays <days>
+sbChance STRAW|HAY|GRASS <0-100>
+
+Lógica do lado do servidor, multijogador suportado. As definições são guardadas em modSettings.]]></pt>
+        <br><![CDATA[Deterioração realista de fardos para Farming Simulator 25. Fardos de palha e feno sem filme deixados ao ar livre apodrecem aos poucos, mas um fardo podre não é desperdiçado: ele pode ser reciclado em esterco.
+
+RECURSOS
+- Fardos sem filme deixados ao ar livre podem criar mofo depois da primeira chuva (chance aleatória por fardo)
+- O mofo é exibido com novas texturas em três estágios até o fardo ficar totalmente podre (7 dias por padrão)
+- Fardos sob um telhado e fardos embalados nunca apodrecem
+- Chances separadas para fardos de palha, feno e grama
+- Fardos podres são reciclados em esterco (rendimento reduzido) para qualquer distribuidor de esterco
+- Sem coleta automática: você decide quando carregar um fardo
+
+COMO RECICLAR
+- Coloque um fardo podre ao lado de um distribuidor de esterco, aproxime-se e aperte R quando o aviso aparecer
+- Ou levante-o com um garfo ou manipulador telescópico e solte-o sobre o distribuidor
+
+COMANDOS DO CONSOLE
+sbSettings
+sbOn / sbOff
+sbDays <days>
+sbChance STRAW|HAY|GRASS <0-100>
+
+Lógica no lado do servidor, multiplayer compatível. As configurações são salvas em modSettings.]]></br>
+        <nl><![CDATA[Realistisch verval van balen voor Farming Simulator 25. Onverpakte stro- en hooibalen die buiten blijven liggen rotten langzaam weg, maar een bedorven baal gaat niet verloren: hij kan worden gerecycled tot mest.
+
+FUNCTIES
+- Onverpakte balen die buiten liggen kunnen na de eerste regen gaan schimmelen (willekeurige kans per baal)
+- Schimmel wordt getoond met nieuwe texturen in drie fasen tot de baal helemaal bedorven is (standaard 7 dagen)
+- Balen onder een dak en verpakte balen bederven nooit
+- Aparte kansen voor stro-, hooi- en grasbalen
+- Bedorven balen worden gerecycled tot mest (lagere opbrengst) voor elke mestverspreider
+- Geen automatisch oppakken: jij bepaalt wanneer een baal wordt geladen
+
+HOE RECYCLEN
+- Leg een bedorven baal naast een mestverspreider, ga dichtbij staan en druk op R als de melding verschijnt
+- Of til hem met een vork of verreiker op en laat hem boven de verspreider vallen
+
+CONSOLEOPDRACHTEN
+sbSettings
+sbOn / sbOff
+sbDays <days>
+sbChance STRAW|HAY|GRASS <0-100>
+
+Logica aan serverzijde, multiplayer ondersteund. Instellingen worden opgeslagen in modSettings.]]></nl>
+        <pl><![CDATA[Realistyczne psucie się balotów w Farming Simulator 25. Niezafoliowane baloty słomy i siana leżące na zewnątrz powoli gniją, ale zepsuty balot się nie marnuje: można go przerobić na obornik.
+
+FUNKCJE
+- Niezafoliowane baloty leżące na zewnątrz mogą zacząć pleśnieć po pierwszym deszczu (losowa szansa dla każdego balotu)
+- Pleśń jest pokazywana nowymi teksturami w trzech etapach, aż balot będzie całkowicie zepsuty (domyślnie 7 dni)
+- Baloty pod dachem i zafoliowane nigdy się nie psują
+- Osobne szanse dla balotów ze słomy, siana i trawy
+- Zepsute baloty są przerabiane na obornik (mniejsza wydajność) dla dowolnego rozrzutnika obornika
+- Brak automatycznego zbierania: sam decydujesz, kiedy załadować balot
+
+JAK PRZERABIAĆ
+- Połóż zepsuty balot obok rozrzutnika obornika, podejdź i naciśnij R, gdy pojawi się podpowiedź
+- Albo podnieś go widłami lub ładowarką teleskopową i upuść nad rozrzutnikiem
+
+POLECENIA KONSOLI
+sbSettings
+sbOn / sbOff
+sbDays <days>
+sbChance STRAW|HAY|GRASS <0-100>
+
+Logika po stronie serwera, obsługa trybu wieloosobowego. Ustawienia są zapisywane w modSettings.]]></pl>
+        <cs><![CDATA[Realistické kažení balíků pro Farming Simulator 25. Balíky slámy a sena ležící venku bez fólie pomalu hnijí, ale zkažený balík se nevyhodí: lze ho recyklovat na hnůj.
+
+FUNKCE
+- Nezabalené balíky ležící venku mohou po prvním dešti plesnivět (náhodná šance pro každý balík)
+- Plíseň se zobrazuje novými texturami ve třech fázích, dokud není balík úplně zkažený (ve výchozím nastavení 7 dní)
+- Balíky pod střechou a zabalené balíky se nikdy nekazí
+- Samostatné šance pro balíky slámy, sena a trávy
+- Zkažené balíky se recyklují na hnůj (snížený výnos) pro libovolné rozmetadlo hnoje
+- Žádné automatické sbírání: sami rozhodujete, kdy balík naložíte
+
+JAK RECYKLOVAT
+- Položte zkažený balík vedle rozmetadla hnoje, přistupte blíž a stiskněte R, až se zobrazí nápověda
+- Nebo ho zvedněte vidlemi či teleskopickým nakladačem a pusťte nad rozmetadlo
+
+PŘÍKAZY KONZOLE
+sbSettings
+sbOn / sbOff
+sbDays <days>
+sbChance STRAW|HAY|GRASS <0-100>
+
+Logika na straně serveru, podpora multiplayeru. Nastavení se ukládají do modSettings.]]></cs>
+        <cz><![CDATA[Realistické kažení balíků pro Farming Simulator 25. Balíky slámy a sena ležící venku bez fólie pomalu hnijí, ale zkažený balík se nevyhodí: lze ho recyklovat na hnůj.
+
+FUNKCE
+- Nezabalené balíky ležící venku mohou po prvním dešti plesnivět (náhodná šance pro každý balík)
+- Plíseň se zobrazuje novými texturami ve třech fázích, dokud není balík úplně zkažený (ve výchozím nastavení 7 dní)
+- Balíky pod střechou a zabalené balíky se nikdy nekazí
+- Samostatné šance pro balíky slámy, sena a trávy
+- Zkažené balíky se recyklují na hnůj (snížený výnos) pro libovolné rozmetadlo hnoje
+- Žádné automatické sbírání: sami rozhodujete, kdy balík naložíte
+
+JAK RECYKLOVAT
+- Položte zkažený balík vedle rozmetadla hnoje, přistupte blíž a stiskněte R, až se zobrazí nápověda
+- Nebo ho zvedněte vidlemi či teleskopickým nakladačem a pusťte nad rozmetadlo
+
+PŘÍKAZY KONZOLE
+sbSettings
+sbOn / sbOff
+sbDays <days>
+sbChance STRAW|HAY|GRASS <0-100>
+
+Logika na straně serveru, podpora multiplayeru. Nastavení se ukládají do modSettings.]]></cz>
+        <hu><![CDATA[Reális bálaromlás a Farming Simulator 25-ben. A fólia nélkül kint hagyott szalma- és szénabálák lassan megromlanak, de a romlott bála nem vész kárba: trágyává újrahasznosítható.
+
+FUNKCIÓK
+- A kint hagyott, nem becsomagolt bálák az első eső után penészedni kezdhetnek (bálánként véletlenszerű esély)
+- A penész új textúrákkal jelenik meg három fokozatban, amíg a bála teljesen meg nem romlik (alapból 7 nap)
+- A tető alatti és a becsomagolt bálák soha nem romlanak meg
+- Külön esély a szalma-, széna- és fűbálákra
+- A romlott bálák trágyává alakulnak (csökkentett hozam) bármelyik trágyaszóróban
+- Nincs automatikus felvétel: te döntöd el, mikor rakod be a bálát
+
+ÚJRAHASZNOSÍTÁS
+- Tegyél egy romlott bálát egy trágyaszóró mellé, állj közel, és nyomd meg az R-t, amikor megjelenik a felirat
+- Vagy emeld meg villával vagy teleszkópos rakodóval, és ejtsd a szóró fölé
+
+KONZOLPARANCSOK
+sbSettings
+sbOn / sbOff
+sbDays <days>
+sbChance STRAW|HAY|GRASS <0-100>
+
+Szerveroldali logika, többjátékos mód támogatott. A beállítások a modSettings mappába mentődnek.]]></hu>
+        <ro><![CDATA[Degradare realistă a baloților pentru Farming Simulator 25. Baloții de paie și fân lăsați neînfoliați afară putrezesc încet, dar un balot stricat nu se pierde: poate fi reciclat în gunoi de grajd.
+
+CARACTERISTICI
+- Baloții neînfoliați lăsați afară pot începe să mucegăiască după prima ploaie (șansă aleatorie pentru fiecare balot)
+- Mucegaiul apare cu texturi noi în trei etape, până când balotul este complet stricat (implicit 7 zile)
+- Baloții de sub acoperiș și cei înfoliați nu se strică niciodată
+- Șanse separate pentru baloții de paie, fân și iarbă
+- Baloții stricați sunt reciclați în gunoi de grajd (randament redus) pentru orice împrăștiator de gunoi
+- Fără ridicare automată: tu decizi când încarci un balot
+
+CUM SE RECICLEAZĂ
+- Pune un balot stricat lângă un împrăștiator de gunoi, apropie-te și apasă R când apare indicația
+- Sau ridică-l cu o furcă ori un telehandler și lasă-l să cadă deasupra împrăștiatorului
+
+COMENZI DIN CONSOLĂ
+sbSettings
+sbOn / sbOff
+sbDays <days>
+sbChance STRAW|HAY|GRASS <0-100>
+
+Logică pe server, multiplayer suportat. Setările sunt salvate în modSettings.]]></ro>
+        <ru><![CDATA[Реалистичная порча тюков для Farming Simulator 25. Тюки соломы и сена без упаковки, оставленные на улице, медленно гниют, но испорченный тюк не пропадает: его можно переработать в навоз.
+
+ВОЗМОЖНОСТИ
+- Тюки без упаковки, оставленные на улице, могут заплесневеть после первого дождя (случайный шанс для каждого тюка)
+- Плесень отображается новыми текстурами в три этапа, пока тюк не испортится полностью (по умолчанию 7 дней)
+- Тюки под крышей и упакованные тюки никогда не портятся
+- Отдельные шансы для тюков соломы, сена и травы
+- Испорченные тюки перерабатываются в навоз (сниженный выход) для любого разбрасывателя навоза
+- Без автоматического подбора: вы сами решаете, когда загружать тюк
+
+КАК ПЕРЕРАБОТАТЬ
+- Положите испорченный тюк рядом с разбрасывателем навоза, подойдите и нажмите R, когда появится подсказка
+- Или поднимите его вилами или телескопическим погрузчиком и отпустите над разбрасывателем
+
+КОМАНДЫ КОНСОЛИ
+sbSettings
+sbOn / sbOff
+sbDays <days>
+sbChance STRAW|HAY|GRASS <0-100>
+
+Серверная логика, мультиплеер поддерживается. Настройки сохраняются в modSettings.]]></ru>
+        <uk><![CDATA[Реалістичне псування тюків для Farming Simulator 25. Тюки соломи й сіна без упаковки, залишені просто неба, повільно гниють, але зіпсований тюк не пропадає: його можна переробити на гній.
+
+МОЖЛИВОСТІ
+- Тюки без упаковки, залишені надворі, можуть запліснявіти після першого дощу (випадковий шанс для кожного тюка)
+- Пліснява відображається новими текстурами в три етапи, доки тюк не зіпсується повністю (за замовчуванням 7 днів)
+- Тюки під дахом і упаковані тюки ніколи не псуються
+- Окремі шанси для тюків соломи, сіна і трави
+- Зіпсовані тюки переробляються на гній (зменшений вихід) для будь-якого розкидача гною
+- Без автоматичного підбору: ви самі вирішуєте, коли завантажувати тюк
+
+ЯК ПЕРЕРОБИТИ
+- Покладіть зіпсований тюк біля розкидача гною, підійдіть і натисніть R, коли з'явиться підказка
+- Або підніміть його вилами чи телескопічним навантажувачем і відпустіть над розкидачем
+
+КОМАНДИ КОНСОЛІ
+sbSettings
+sbOn / sbOff
+sbDays <days>
+sbChance STRAW|HAY|GRASS <0-100>
+
+Серверна логіка, мультиплеєр підтримується. Налаштування зберігаються в modSettings.]]></uk>
+        <tr><![CDATA[Farming Simulator 25 için gerçekçi balya bozulması. Dışarıda sarılmadan bırakılan saman ve ot balyaları yavaş yavaş çürür, ancak bozulmuş bir balya boşa gitmez: gübreye dönüştürülebilir.
+
+ÖZELLİKLER
+- Dışarıda bırakılan sarılmamış balyalar ilk yağmurdan sonra küflenmeye başlayabilir (her balya için rastgele şans)
+- Küf, balya tamamen bozulana kadar üç aşamada yeni dokularla gösterilir (varsayılan 7 gün)
+- Çatı altındaki ve sarılı balyalar asla bozulmaz
+- Saman, ot ve çim balyaları için ayrı şanslar
+- Bozulmuş balyalar herhangi bir gübre dağıtıcı için gübreye dönüştürülür (azaltılmış verim)
+- Otomatik toplama yok: balyayı ne zaman yükleyeceğine sen karar verirsin
+
+NASIL DÖNÜŞTÜRÜLÜR
+- Bozulmuş bir balyayı gübre dağıtıcının yanına koyun, yaklaşın ve ipucu göründüğünde R tuşuna basın
+- Ya da çatal veya teleskopik yükleyiciyle kaldırıp dağıtıcının üzerine bırakın
+
+KONSOL KOMUTLARI
+sbSettings
+sbOn / sbOff
+sbDays <days>
+sbChance STRAW|HAY|GRASS <0-100>
+
+Sunucu taraflı mantık, çok oyunculu desteklenir. Ayarlar modSettings içine kaydedilir.]]></tr>
+        <da><![CDATA[Realistisk forfald af baller til Farming Simulator 25. Halm- og høballer uden indpakning, der ligger udendørs, rådner langsomt, men en fordærvet balle går ikke til spilde: den kan genbruges som gødning.
+
+FUNKTIONER
+- Uindpakkede baller udendørs kan begynde at skimmle efter det første regnvejr (tilfældig chance pr. balle)
+- Skimmel vises med nye teksturer i tre trin, indtil ballen er helt fordærvet (standard 7 dage)
+- Baller under tag og indpakkede baller fordærves aldrig
+- Separate chancer for halm-, hø- og græsballer
+- Fordærvede baller genbruges som gødning (nedsat udbytte) til enhver gødningsspreder
+- Ingen automatisk opsamling: du bestemmer, hvornår en balle lastes
+
+SÅDAN GENBRUGER DU
+- Placér en fordærvet balle ved siden af en gødningsspreder, stå tæt på og tryk på R, når vejledningen vises
+- Eller løft den med en gaffel eller teleskoplæsser og slip den over spreder
+
+KONSOLKOMMANDOER
+sbSettings
+sbOn / sbOff
+sbDays <days>
+sbChance STRAW|HAY|GRASS <0-100>
+
+Logik på serversiden, multiplayer understøttes. Indstillinger gemmes i modSettings.]]></da>
+        <no><![CDATA[Realistisk forfall av baller i Farming Simulator 25. Halm- og høyballer uten plast som blir liggende ute, råtner sakte, men en bedervet ball går ikke til spille: den kan gjenvinnes som gjødsel.
+
+FUNKSJONER
+- Ikke innpakkede baller som ligger ute kan begynne å mugne etter det første regnet (tilfeldig sjanse per ball)
+- Mugg vises med nye teksturer i tre trinn til ballen er helt bedervet (standard 7 dager)
+- Baller under tak og innpakkede baller blir aldri bedervet
+- Separate sjanser for halm-, høy- og gressballer
+- Bedervede baller gjenvinnes som gjødsel (redusert utbytte) for enhver gjødselspreder
+- Ingen automatisk opplasting: du bestemmer når en ball lastes
+
+SLIK GJENVINNER DU
+- Plasser en bedervet ball ved siden av en gjødselspreder, stå nær og trykk R når veiledningen vises
+- Eller løft den med gaffel eller teleskoplaster og slipp den over spreder
+
+KONSOLLKOMMANDOER
+sbSettings
+sbOn / sbOff
+sbDays <days>
+sbChance STRAW|HAY|GRASS <0-100>
+
+Logikk på serversiden, flerspiller støttes. Innstillinger lagres i modSettings.]]></no>
+        <sv><![CDATA[Realistisk förfall av balar i Farming Simulator 25. Hö- och halmbalar utan plast som blir liggande ute ruttnar långsamt, men en förstörd bal går inte till spillo: den kan återvinnas som gödsel.
+
+FUNKTIONER
+- Oinpackade balar som ligger ute kan börja mögla efter det första regnet (slumpmässig chans per bal)
+- Mögel visas med nya texturer i tre steg tills balen är helt förstörd (standard 7 dagar)
+- Balar under tak och inplastade balar förstörs aldrig
+- Separata chanser för halm-, hö- och gräsbalar
+- Förstörda balar återvinns som gödsel (minskad avkastning) för alla gödselspridare
+- Ingen automatisk upplockning: du bestämmer när en bal lastas
+
+SÅ ÅTERVINNER DU
+- Placera en förstörd bal bredvid en gödselspridare, stå nära och tryck på R när anvisningen visas
+- Eller lyft den med gaffel eller teleskoplastare och släpp den över spridaren
+
+KONSOLKOMMANDON
+sbSettings
+sbOn / sbOff
+sbDays <days>
+sbChance STRAW|HAY|GRASS <0-100>
+
+Logik på serversidan, flerspelarläge stöds. Inställningar sparas i modSettings.]]></sv>
+        <fi><![CDATA[Realistinen paalien pilaantuminen Farming Simulator 25:ssä. Ulos jätetyt käärimättömät olki- ja heinäpaalit lahoavat hitaasti, mutta pilaantunut paali ei mene hukkaan: sen voi kierrättää lannaksi.
+
+OMINAISUUDET
+- Ulos jätetyt käärimättömät paalit voivat alkaa homehtua ensimmäisen sateen jälkeen (satunnainen todennäköisyys paalia kohti)
+- Home näytetään uusilla tekstuureilla kolmessa vaiheessa, kunnes paali on täysin pilaantunut (oletuksena 7 päivää)
+- Katon alla olevat ja käärityt paalit eivät pilaannu koskaan
+- Erilliset todennäköisyydet olki-, heinä- ja ruohopaaleille
+- Pilaantuneet paalit kierrätetään lannaksi (pienempi saanto) mille tahansa lannanlevittimelle
+- Ei automaattista poimintaa: päätät itse, milloin paali ladataan
+
+NÄIN KIERRÄTÄT
+- Aseta pilaantunut paali lannanlevittimen viereen, mene lähelle ja paina R, kun vihje ilmestyy
+- Tai nosta se haarukalla tai teleskooppilastaajalla ja pudota levittimen päälle
+
+KONSOLIKOMENNOT
+sbSettings
+sbOn / sbOff
+sbDays <days>
+sbChance STRAW|HAY|GRASS <0-100>
+
+Palvelinpuolen logiikka, moninpeli tuettu. Asetukset tallennetaan modSettings-kansioon.]]></fi>
+        <id><![CDATA[Pembusukan bal yang realistis untuk Farming Simulator 25. Bal jerami dan rumput kering tanpa bungkus yang dibiarkan di luar akan membusuk perlahan, tetapi bal busuk tidak terbuang: bisa didaur ulang menjadi pupuk kandang.
+
+FITUR
+- Bal tanpa bungkus yang dibiarkan di luar bisa berjamur setelah hujan pertama (peluang acak per bal)
+- Jamur ditampilkan dengan tekstur baru dalam tiga tahap hingga bal busuk sepenuhnya (bawaan 7 hari)
+- Bal di bawah atap dan bal berbungkus tidak pernah busuk
+- Peluang terpisah untuk bal jerami, rumput kering, dan rumput
+- Bal busuk didaur ulang menjadi pupuk kandang (hasil berkurang) untuk penebar pupuk kandang apa pun
+- Tidak ada pengambilan otomatis: Anda yang menentukan kapan bal dimuat
+
+CARA MENDAUR ULANG
+- Letakkan bal busuk di samping penebar pupuk kandang, dekati dan tekan R saat petunjuk muncul
+- Atau angkat dengan garpu atau telehandler lalu jatuhkan di atas penebar
+
+PERINTAH KONSOL
+sbSettings
+sbOn / sbOff
+sbDays <days>
+sbChance STRAW|HAY|GRASS <0-100>
+
+Logika sisi server, multipemain didukung. Pengaturan disimpan di modSettings.]]></id>
+        <vi><![CDATA[Cơ chế hư hỏng bó chân thực cho Farming Simulator 25. Các bó rơm và cỏ khô không bọc để ngoài trời sẽ mục dần, nhưng bó hỏng không bị lãng phí: có thể tái chế thành phân chuồng.
+
+TÍNH NĂNG
+- Bó không bọc để ngoài trời có thể bắt đầu mốc sau cơn mưa đầu tiên (xác suất ngẫu nhiên cho từng bó)
+- Nấm mốc hiển thị bằng kết cấu mới theo ba giai đoạn cho đến khi bó hỏng hoàn toàn (mặc định 7 ngày)
+- Bó dưới mái che và bó đã bọc không bao giờ hỏng
+- Xác suất riêng cho bó rơm, cỏ khô và cỏ tươi
+- Bó hỏng được tái chế thành phân chuồng (sản lượng giảm) cho mọi máy rải phân chuồng
+- Không tự động nhặt: bạn quyết định khi nào nạp bó
+
+CÁCH TÁI CHẾ
+- Đặt bó hỏng cạnh máy rải phân chuồng, lại gần và nhấn R khi gợi ý xuất hiện
+- Hoặc nâng bằng càng hoặc xe nâng tay dài rồi thả lên trên máy rải
+
+LỆNH CONSOLE
+sbSettings
+sbOn / sbOff
+sbDays <days>
+sbChance STRAW|HAY|GRASS <0-100>
+
+Logic phía máy chủ, hỗ trợ nhiều người chơi. Cài đặt được lưu trong modSettings.]]></vi>
+        <jp><![CDATA[Farming Simulator 25 向けのリアルなベール劣化MODです。ラップされていない藁や干し草のベールを屋外に放置すると徐々に腐りますが、傷んだベールも無駄にはなりません。堆肥としてリサイクルできます。
+
+機能
+- 屋外に放置されたラップなしのベールは、最初の雨の後にカビが生え始めることがあります（ベールごとのランダム確率）
+- カビは新しいテクスチャで3段階に表示され、ベールが完全に傷むまで進行します（初期設定は7日）
+- 屋根の下にあるベールとラップ済みのベールは傷みません
+- 藁・干し草・牧草のベールごとに個別の確率を設定可能
+- 傷んだベールは任意の堆肥散布機用の堆肥にリサイクルされます（収量は減少）
+- 自動回収はありません。ベールを積み込むタイミングはプレイヤーが決めます
+
+リサイクル方法
+- 傷んだベールを堆肥散布機の横に置き、近づいて表示が出たらRキーを押します
+- またはフォークやテレハンドラーで持ち上げ、散布機の上に落とします
+
+コンソールコマンド
+sbSettings
+sbOn / sbOff
+sbDays <days>
+sbChance STRAW|HAY|GRASS <0-100>
+
+サーバー側ロジック、マルチプレイ対応。設定はmodSettingsに保存されます。]]></jp>
+        <kr><![CDATA[Farming Simulator 25용 현실적인 베일 부패 모드입니다. 포장하지 않은 짚과 건초 베일을 야외에 두면 서서히 썩지만, 상한 베일도 버려지지 않습니다. 퇴비로 재활용할 수 있습니다.
+
+기능
+- 야외에 둔 포장되지 않은 베일은 첫 비가 온 뒤 곰팡이가 피기 시작할 수 있습니다(베일마다 무작위 확률)
+- 곰팡이는 새 텍스처로 3단계에 걸쳐 표시되며 베일이 완전히 상할 때까지 진행됩니다(기본 7일)
+- 지붕 아래에 있는 베일과 포장된 베일은 절대 상하지 않습니다
+- 짚, 건초, 풀 베일에 대해 각각 별도의 확률 설정
+- 상한 베일은 모든 퇴비 살포기용 퇴비로 재활용됩니다(수확량 감소)
+- 자동 수거 없음: 베일을 언제 실을지 직접 결정합니다
+
+재활용 방법
+- 상한 베일을 퇴비 살포기 옆에 두고 가까이 가서 안내가 표시되면 R 키를 누릅니다
+- 또는 포크나 텔레핸들러로 들어 올려 살포기 위에 떨어뜨립니다
+
+콘솔 명령어
+sbSettings
+sbOn / sbOff
+sbDays <days>
+sbChance STRAW|HAY|GRASS <0-100>
+
+서버 측 로직, 멀티플레이 지원. 설정은 modSettings에 저장됩니다.]]></kr>
+        <ct><![CDATA[為 Farming Simulator 25 打造的真實草捆腐壞模組。未包裝的稻草與乾草捆放在戶外會慢慢腐爛，但腐壞的草捆不會浪費：可以回收成堆肥。
+
+功能
+- 放在戶外且未包裝的草捆在第一場雨後可能開始發霉（每個草捆隨機機率）
+- 黴菌以新材質分三個階段顯示，直到草捆完全腐壞（預設 7 天）
+- 屋頂下的草捆與已包裝的草捆永遠不會腐壞
+- 稻草、乾草與青草捆可分別設定機率
+- 腐壞草捆可回收成堆肥（產量降低），適用於任何堆肥撒肥機
+- 不會自動撿取：由你決定何時裝載草捆
+
+回收方式
+- 將腐壞草捆放在堆肥撒肥機旁，靠近後在提示出現時按 R 鍵
+- 或用叉子或伸縮臂裝載機舉起，並從撒肥機上方放下
+
+控制台指令
+sbSettings
+sbOn / sbOff
+sbDays <days>
+sbChance STRAW|HAY|GRASS <0-100>
+
+伺服器端邏輯，支援多人遊戲。設定儲存在 modSettings。]]></ct>
+    </description>
+    <iconFilename>icon_SpoiltBales.dds</iconFilename>
+    <multiplayer supported="true"/>
+    <l10n filenamePrefix="l10n/l10n" />
+    <extraSourceFiles>
+        <sourceFile filename="scripts/SpoiltBales.lua"/>
+    </extraSourceFiles>
+</modDesc>

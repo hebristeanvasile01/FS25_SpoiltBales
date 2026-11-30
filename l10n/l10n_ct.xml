@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="sb_loadPrompt" text="裝載腐壞草捆" />
+        <text name="sb_loaded" text="已裝載腐壞草捆：堆肥 +%d 升" />
+        <text name="sb_full" text="撒肥機已滿" />
+        <text name="sb_loadedDrop" text="腐壞草捆已裝入撒肥機" />
+        <text name="sb_title" text="腐壞草捆回收" />
+        <text name="sb_enabled" text="草捆腐壞" />
+        <text name="sb_days" text="完全腐壞所需天數" />
+        <text name="sb_chance" text="發霉機率：%s" />
+        <text name="sb_enabled_tt" text="開啟或關閉草捆腐壞功能。" />
+        <text name="sb_days_tt" text="從第一場雨到草捆完全腐壞的遊戲天數。" />
+        <text name="sb_chance_tt" text="此類草捆在第一場雨後開始發霉的機率。" />
+    </texts>
+</l10n>

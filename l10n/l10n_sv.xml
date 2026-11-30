@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="sb_loadPrompt" text="Lasta förstörd bal" />
+        <text name="sb_loaded" text="Förstörd bal lastad: +%d l gödsel" />
+        <text name="sb_full" text="Spridaren är full" />
+        <text name="sb_loadedDrop" text="Förstörd bal lastad i spridaren" />
+        <text name="sb_title" text="Återvinning av förstörda balar" />
+        <text name="sb_enabled" text="Förfall av balar" />
+        <text name="sb_days" text="Dagar tills helt förstörd" />
+        <text name="sb_chance" text="Mögelchans: %s" />
+        <text name="sb_enabled_tt" text="Slår på eller av förfall av balar." />
+        <text name="sb_days_tt" text="Speldagar från det första regnet tills balen är helt förstörd." />
+        <text name="sb_chance_tt" text="Chansen att en bal av denna typ börjar mögla efter det första regnet." />
+    </texts>
+</l10n>

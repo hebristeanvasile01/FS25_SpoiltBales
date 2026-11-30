@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="sb_loadPrompt" text="Bozulmuş balyayı yükle" />
+        <text name="sb_loaded" text="Bozulmuş balya yüklendi: +%d l gübre" />
+        <text name="sb_full" text="Gübre dağıtıcı dolu" />
+        <text name="sb_loadedDrop" text="Bozulmuş balya gübre dağıtıcıya yüklendi" />
+        <text name="sb_title" text="Bozulmuş Balya Geri Dönüşümü" />
+        <text name="sb_enabled" text="Balya bozulması" />
+        <text name="sb_days" text="Tamamen bozulana kadar gün" />
+        <text name="sb_chance" text="Küf şansı: %s" />
+        <text name="sb_enabled_tt" text="Balya bozulmasını açar veya kapatır." />
+        <text name="sb_days_tt" text="İlk yağmurdan balya tamamen bozulana kadar geçen oyun günü." />
+        <text name="sb_chance_tt" text="Bu türdeki bir balyanın ilk yağmurdan sonra küflenmeye başlama şansı." />
+    </texts>
+</l10n>

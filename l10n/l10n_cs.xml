@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="sb_loadPrompt" text="Naložit zkažený balík" />
+        <text name="sb_loaded" text="Zkažený balík naložen: +%d l hnoje" />
+        <text name="sb_full" text="Rozmetadlo je plné" />
+        <text name="sb_loadedDrop" text="Zkažený balík naložen do rozmetadla" />
+        <text name="sb_title" text="Recyklace zkažených balíků" />
+        <text name="sb_enabled" text="Kažení balíků" />
+        <text name="sb_days" text="Dny do úplného zkažení" />
+        <text name="sb_chance" text="Šance na plíseň: %s" />
+        <text name="sb_enabled_tt" text="Zapíná nebo vypíná kažení balíků." />
+        <text name="sb_days_tt" text="Herní dny od prvního deště do úplného zkažení balíku." />
+        <text name="sb_chance_tt" text="Šance, že balík tohoto typu začne po prvním dešti plesnivět." />
+    </texts>
+</l10n>

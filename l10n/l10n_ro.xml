@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="sb_loadPrompt" text="Încarcă balotul stricat" />
+        <text name="sb_loaded" text="Balot stricat încărcat: +%d l gunoi de grajd" />
+        <text name="sb_full" text="Împrăștiatorul este plin" />
+        <text name="sb_loadedDrop" text="Balot stricat încărcat în împrăștiator" />
+        <text name="sb_title" text="Reciclare baloți stricați" />
+        <text name="sb_enabled" text="Deteriorarea baloților" />
+        <text name="sb_days" text="Zile până la stricare completă" />
+        <text name="sb_chance" text="Șansă de mucegai: %s" />
+        <text name="sb_enabled_tt" text="Activează sau dezactivează deteriorarea baloților." />
+        <text name="sb_days_tt" text="Zile de joc de la prima ploaie până când balotul este complet stricat." />
+        <text name="sb_chance_tt" text="Șansa ca un balot de acest tip să înceapă să mucegăiască după prima ploaie." />
+    </texts>
+</l10n>

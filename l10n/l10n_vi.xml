@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="sb_loadPrompt" text="Nạp bó hỏng" />
+        <text name="sb_loaded" text="Đã nạp bó hỏng: +%d l phân chuồng" />
+        <text name="sb_full" text="Máy rải đã đầy" />
+        <text name="sb_loadedDrop" text="Đã nạp bó hỏng vào máy rải" />
+        <text name="sb_title" text="Tái chế bó rơm hỏng" />
+        <text name="sb_enabled" text="Hư hỏng bó" />
+        <text name="sb_days" text="Số ngày đến khi hỏng hoàn toàn" />
+        <text name="sb_chance" text="Xác suất mốc: %s" />
+        <text name="sb_enabled_tt" text="Bật hoặc tắt cơ chế hư hỏng bó." />
+        <text name="sb_days_tt" text="Số ngày trong game từ cơn mưa đầu tiên đến khi bó hỏng hoàn toàn." />
+        <text name="sb_chance_tt" text="Xác suất bó loại này bắt đầu mốc sau cơn mưa đầu tiên." />
+    </texts>
+</l10n>

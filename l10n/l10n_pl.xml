@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="sb_loadPrompt" text="Załaduj zepsuty balot" />
+        <text name="sb_loaded" text="Załadowano zepsuty balot: +%d l obornika" />
+        <text name="sb_full" text="Rozrzutnik jest pełny" />
+        <text name="sb_loadedDrop" text="Zepsuty balot załadowany do rozrzutnika" />
+        <text name="sb_title" text="Recykling zepsutych balotów" />
+        <text name="sb_enabled" text="Psucie się balotów" />
+        <text name="sb_days" text="Dni do całkowitego zepsucia" />
+        <text name="sb_chance" text="Szansa na pleśń: %s" />
+        <text name="sb_enabled_tt" text="Włącza lub wyłącza psucie się balotów." />
+        <text name="sb_days_tt" text="Dni gry od pierwszego deszczu do całkowitego zepsucia balotu." />
+        <text name="sb_chance_tt" text="Szansa, że balot tego typu zacznie pleśnieć po pierwszym deszczu." />
+    </texts>
+</l10n>

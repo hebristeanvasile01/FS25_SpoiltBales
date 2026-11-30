@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="sb_loadPrompt" text="Cargar paca podrida" />
+        <text name="sb_loaded" text="Paca podrida cargada: +%d l de estiércol" />
+        <text name="sb_full" text="El esparcidor está lleno" />
+        <text name="sb_loadedDrop" text="Paca podrida cargada en el esparcidor" />
+        <text name="sb_title" text="Reciclaje de pacas podridas" />
+        <text name="sb_enabled" text="Deterioro de pacas" />
+        <text name="sb_days" text="Días hasta pudrirse por completo" />
+        <text name="sb_chance" text="Probabilidad de moho: %s" />
+        <text name="sb_enabled_tt" text="Activa o desactiva el deterioro de las pacas." />
+        <text name="sb_days_tt" text="Días de juego desde la primera lluvia hasta que la paca está totalmente podrida." />
+        <text name="sb_chance_tt" text="Probabilidad de que una paca de este tipo empiece a enmohecerse tras la primera lluvia." />
+    </texts>
+</l10n>

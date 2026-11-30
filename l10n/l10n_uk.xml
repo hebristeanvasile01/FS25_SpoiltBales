@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="sb_loadPrompt" text="Завантажити зіпсований тюк" />
+        <text name="sb_loaded" text="Зіпсований тюк завантажено: +%d л гною" />
+        <text name="sb_full" text="Розкидач повний" />
+        <text name="sb_loadedDrop" text="Зіпсований тюк завантажено в розкидач" />
+        <text name="sb_title" text="Переробка зіпсованих тюків" />
+        <text name="sb_enabled" text="Псування тюків" />
+        <text name="sb_days" text="Днів до повного псування" />
+        <text name="sb_chance" text="Шанс пліснявіння: %s" />
+        <text name="sb_enabled_tt" text="Вмикає або вимикає псування тюків." />
+        <text name="sb_days_tt" text="Ігрові дні від першого дощу до повного псування тюка." />
+        <text name="sb_chance_tt" text="Шанс того, що тюк цього типу почне пліснявіти після першого дощу." />
+    </texts>
+</l10n>

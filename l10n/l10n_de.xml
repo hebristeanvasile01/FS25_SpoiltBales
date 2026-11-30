@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="sb_loadPrompt" text="Verdorbenen Ballen laden" />
+        <text name="sb_loaded" text="Verdorbener Ballen geladen: +%d l Mist" />
+        <text name="sb_full" text="Streuer ist voll" />
+        <text name="sb_loadedDrop" text="Verdorbener Ballen in den Streuer geladen" />
+        <text name="sb_title" text="Verdorbene Ballen Recycler" />
+        <text name="sb_enabled" text="Ballenverfall" />
+        <text name="sb_days" text="Tage bis zum vollständigen Verderb" />
+        <text name="sb_chance" text="Schimmelchance: %s" />
+        <text name="sb_enabled_tt" text="Schaltet den Ballenverfall ein oder aus." />
+        <text name="sb_days_tt" text="Spieltage vom ersten Regen, bis der Ballen ganz verdorben ist." />
+        <text name="sb_chance_tt" text="Wahrscheinlichkeit, dass ein Ballen dieser Art nach dem ersten Regen zu schimmeln beginnt." />
+    </texts>
+</l10n>

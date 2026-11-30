@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+    <texts>
+        <text name="sb_loadPrompt" text="Indlæs fordærvet balle" />
+        <text name="sb_loaded" text="Fordærvet balle indlæst: +%d l gødning" />
+        <text name="sb_full" text="Sprederen er fuld" />
+        <text name="sb_loadedDrop" text="Fordærvet balle indlæst i sprederen" />
+        <text name="sb_title" text="Genbrug af fordærvede baller" />
+        <text name="sb_enabled" text="Forfald af baller" />
+        <text name="sb_days" text="Dage til helt fordærvet" />
+        <text name="sb_chance" text="Chance for skimmel: %s" />
+        <text name="sb_enabled_tt" text="Slår forfald af baller til eller fra." />
+        <text name="sb_days_tt" text="Spildage fra det første regnvejr, til ballen er helt fordærvet." />
+        <text name="sb_chance_tt" text="Chancen for, at en balle af denne type begynder at skimmle efter det første regnvejr." />
+    </texts>
+</l10n>
