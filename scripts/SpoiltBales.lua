@@ -373,6 +373,11 @@ function SpoiltBales:update(dt)
     local step = self.timer
     self.timer = 0
 
+    if self.pending ~= nil then
+        self.pendingAge = (self.pendingAge or 0) + step
+        if self.pendingAge > 90000 then self.pending = nil end
+    end
+
     local env = g_currentMission.environment
     local rain = 0
     if env ~= nil and env.weather ~= nil and env.weather.getRainFallScale ~= nil then
@@ -386,6 +391,9 @@ function SpoiltBales:update(dt)
         local ok, err = pcall(function()
             local ft = SpoiltBales.fillTypeName(b)
             if not isTargetType(ft) then return end
+            if self.pending ~= nil and self.exposure[b] == nil and not self.immune[b] and self.spoilt[b] ~= true then
+                self:claimState(b, ft)
+            end
             if self.spoilt[b] ~= true then
                 if not self.enabled or self.immune[b] or SpoiltBales.wrapped(b) or self:isCovered(b) then return end
                 local m = self.exposure[b]
@@ -516,7 +524,19 @@ function SpoiltBales.cloneRow(frame, templateRow, title, tip)
     if option == nil then error("option element not found in template row") end
     option.id = nil
     if texts[1] ~= nil then texts[1]:setText(title) end
-    if texts[2] ~= nil then texts[2]:setText(tip) end
+    -- the hover tooltip lives inside the option element (cloned from the traffic row): replace its text
+    local function setTip(el)
+        for _, c in ipairs(el.elements or {}) do
+            local prof = tostring(c.profile or ""):lower()
+            if (c.name == "toolTip" or prof:find("tooltip", 1, true) ~= nil) and c.setText ~= nil then
+                c:setText(tip)
+            end
+            setTip(c)
+        end
+    end
+    setTip(option)
+    setTip(row)
+    option.toolTipText = tip
     return row, option
 end
 
@@ -621,12 +641,130 @@ if InGameMenuSettingsFrame ~= nil and InGameMenuSettingsFrame.onFrameOpen ~= nil
 end
 
 
+
+-- ---------------------------------------------------------------- savegame persistence
+function SpoiltBales.statePath()
+    local mi = g_currentMission ~= nil and g_currentMission.missionInfo or nil
+    if mi == nil or mi.savegameDirectory == nil then return nil end
+    return mi.savegameDirectory .. "/spoiltBales.xml"
+end
+
+function SpoiltBales.baleId(b)
+    local id = b.uniqueId
+    if id == nil and b.getUniqueId ~= nil then
+        local ok, r = pcall(b.getUniqueId, b)
+        if ok then id = r end
+    end
+    return id
+end
+
+function SpoiltBales:saveState()
+    if g_currentMission == nil or not g_currentMission:getIsServer() then return end
+    local path = self.statePath()
+    if path == nil then return end
+    local ok, err = pcall(function()
+        local f = createXMLFile("sbState", path, "spoiltBales")
+        local n = 0
+        for _, b in ipairs(self:getBales()) do
+            local state, m
+            if self.spoilt[b] == true then state = 2
+            elseif self.immune[b] then state = 1
+            elseif self.exposure[b] ~= nil then state = 0 m = self.exposure[b] end
+            if state ~= nil and b.nodeId ~= nil then
+                local key = string.format("spoiltBales.bale(%d)", n)
+                local x, y, z = getWorldTranslation(b.nodeId)
+                setXMLInt(f, key .. "#state", state)
+                setXMLFloat(f, key .. "#m", m or 0)
+                setXMLFloat(f, key .. "#x", x)
+                setXMLFloat(f, key .. "#y", y)
+                setXMLFloat(f, key .. "#z", z)
+                setXMLString(f, key .. "#ft", SpoiltBales.fillTypeName(b) or "")
+                local id = SpoiltBales.baleId(b)
+                if id ~= nil then setXMLString(f, key .. "#id", tostring(id)) end
+                n = n + 1
+            end
+        end
+        saveXMLFile(f)
+        delete(f)
+        log("saved state of %d bales", n)
+    end)
+    if not ok then log("could not save bale state: %s", tostring(err)) end
+end
+
+function SpoiltBales:loadState()
+    self.pending = nil
+    if g_currentMission == nil or not g_currentMission:getIsServer() then return end
+    local path = self.statePath()
+    if path == nil or not fileExists(path) then return end
+    local ok, err = pcall(function()
+        local f = loadXMLFile("sbState", path)
+        local list, i = {}, 0
+        while true do
+            local key = string.format("spoiltBales.bale(%d)", i)
+            if not hasXMLProperty(f, key) then break end
+            list[#list + 1] = {
+                state = getXMLInt(f, key .. "#state") or 0,
+                m = getXMLFloat(f, key .. "#m") or 0,
+                x = getXMLFloat(f, key .. "#x") or 0,
+                y = getXMLFloat(f, key .. "#y") or 0,
+                z = getXMLFloat(f, key .. "#z") or 0,
+                ft = getXMLString(f, key .. "#ft") or "",
+                id = getXMLString(f, key .. "#id"),
+            }
+            i = i + 1
+        end
+        delete(f)
+        if #list > 0 then
+            self.pending = list
+            self.pendingAge = 0
+        end
+        log("loaded state of %d bales", #list)
+    end)
+    if not ok then log("could not load bale state: %s", tostring(err)) end
+end
+
+-- give a freshly loaded bale the state it had when the game was saved
+function SpoiltBales:claimState(b, ft)
+    local list = self.pending
+    if list == nil or b.nodeId == nil then return end
+    local pick
+    local id = SpoiltBales.baleId(b)
+    if id ~= nil then
+        for i, e in ipairs(list) do
+            if e.id ~= nil and e.id == tostring(id) then pick = i break end
+        end
+    end
+    if pick == nil then
+        local x, y, z = getWorldTranslation(b.nodeId)
+        local best = 0.75
+        for i, e in ipairs(list) do
+            if e.ft == ft then
+                local d = math.sqrt((e.x - x) ^ 2 + (e.y - y) ^ 2 + (e.z - z) ^ 2)
+                if d < best then best, pick = d, i end
+            end
+        end
+    end
+    if pick == nil then return end
+    local e = table.remove(list, pick)
+    if e.state == 2 then self.spoilt[b] = true
+    elseif e.state == 1 then self.immune[b] = true
+    else self.exposure[b] = e.m end
+    if #list == 0 then self.pending = nil end
+end
+
+if FSBaseMission ~= nil and FSBaseMission.saveSavegame ~= nil then
+    FSBaseMission.saveSavegame = Utils.appendedFunction(FSBaseMission.saveSavegame, function()
+        SpoiltBales:saveState()
+    end)
+end
+
 function SpoiltBales:loadMap()
     addConsoleCommand("sbList", "List spoilt bales", "consoleList", self)
     addConsoleCommand("sbShaderInfo", "Print bale shader info to log", "consoleShaderInfo", self)
     addConsoleCommand("sbSpoilAll", "Spoil all straw/hay bales (test)", "consoleSpoilAll", self)
     self:loadSettings()
     self:loadMaterials()
+    self:loadState()
     addConsoleCommand("sbSettings", "Show Spoilt Bales settings", "consoleSettings", self)
     addConsoleCommand("sbDays", "Days until fully spoilt: sbDays 1", "consoleDays", self)
     addConsoleCommand("sbOn", "Enable bale spoiling", "consoleOn", self)
