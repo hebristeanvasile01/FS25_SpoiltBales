@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <l10n>
     <texts>
-        <text name="sb_loadPrompt" text="Charger la balle pourrie" />
-        <text name="sb_loaded" text="Balle pourrie chargée : +%d l de fumier" />
-        <text name="sb_full" text="L'épandeur est plein" />
         <text name="sb_loadedDrop" text="Balle pourrie chargée dans l'épandeur" />
         <text name="sb_title" text="Recyclage des balles pourries" />
         <text name="sb_enabled" text="Pourrissement des balles" />

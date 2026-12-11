@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <l10n>
     <texts>
-        <text name="sb_loadPrompt" text="裝載腐壞草捆" />
-        <text name="sb_loaded" text="已裝載腐壞草捆：堆肥 +%d 升" />
-        <text name="sb_full" text="撒肥機已滿" />
         <text name="sb_loadedDrop" text="腐壞草捆已裝入撒肥機" />
         <text name="sb_title" text="腐壞草捆回收" />
         <text name="sb_enabled" text="草捆腐壞" />

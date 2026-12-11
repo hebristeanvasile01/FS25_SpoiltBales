@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <l10n>
     <texts>
-        <text name="sb_loadPrompt" text="Carica balla marcia" />
-        <text name="sb_loaded" text="Balla marcia caricata: +%d l di letame" />
-        <text name="sb_full" text="Lo spandiletame è pieno" />
         <text name="sb_loadedDrop" text="Balla marcia caricata nello spandiletame" />
         <text name="sb_title" text="Riciclo balle marce" />
         <text name="sb_enabled" text="Deterioramento balle" />

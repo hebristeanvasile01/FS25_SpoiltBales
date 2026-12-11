@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <l10n>
     <texts>
-        <text name="sb_loadPrompt" text="상한 베일 싣기" />
-        <text name="sb_loaded" text="상한 베일 적재: 퇴비 +%d L" />
-        <text name="sb_full" text="살포기가 가득 찼습니다" />
         <text name="sb_loadedDrop" text="상한 베일을 살포기에 실었습니다" />
         <text name="sb_title" text="상한 베일 재활용" />
         <text name="sb_enabled" text="베일 부패" />

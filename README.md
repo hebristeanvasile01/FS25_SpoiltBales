@@ -7,7 +7,7 @@ Farming Simulator 25 mod. Unwrapped straw, hay and grass bales left outside star
 - Full spoilage after 7 game days of rain exposure (configurable)
 - Visual change in 3 moldy stages, then a fully spoilt look
 - Roofed storage protects bales
-- Recycling into manure (35% of the bale volume): press R next to a spoilt bale beside a spreader, or lift it with a fork/telehandler and drop it above the spreader. No automatic pick-up
+- Recycling into manure (35% of the bale volume): lift a spoilt bale with a fork/telehandler and drop it above a spreader. No automatic pick-up
 - In-game settings page (ESC > Settings > General): enable, days, chance per type
 - Console commands: sbSettings, sbOn, sbOff, sbDays, sbChance, sbList, sbSpoilAll
 - 27 languages, multiplayer supported

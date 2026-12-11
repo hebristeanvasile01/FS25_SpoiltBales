@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <l10n>
     <texts>
-        <text name="sb_loadPrompt" text="Загрузить испорченный тюк" />
-        <text name="sb_loaded" text="Испорченный тюк загружен: +%d л навоза" />
-        <text name="sb_full" text="Разбрасыватель полон" />
         <text name="sb_loadedDrop" text="Испорченный тюк загружен в разбрасыватель" />
         <text name="sb_title" text="Переработка испорченных тюков" />
         <text name="sb_enabled" text="Порча тюков" />

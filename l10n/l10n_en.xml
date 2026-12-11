@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <l10n>
     <texts>
-        <text name="sb_loadPrompt" text="Load spoilt bale" />
-        <text name="sb_loaded" text="Spoilt bale loaded: +%d l manure" />
-        <text name="sb_full" text="Spreader is full" />
         <text name="sb_loadedDrop" text="Spoilt bale loaded into the spreader" />
         <text name="sb_title" text="Spoilt Bales Recycler" />
         <text name="sb_enabled" text="Bale spoiling" />

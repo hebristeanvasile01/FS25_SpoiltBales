@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <l10n>
     <texts>
-        <text name="sb_loadPrompt" text="Lasta förstörd bal" />
-        <text name="sb_loaded" text="Förstörd bal lastad: +%d l gödsel" />
-        <text name="sb_full" text="Spridaren är full" />
         <text name="sb_loadedDrop" text="Förstörd bal lastad i spridaren" />
         <text name="sb_title" text="Återvinning av förstörda balar" />
         <text name="sb_enabled" text="Förfall av balar" />

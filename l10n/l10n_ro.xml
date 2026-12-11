@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <l10n>
     <texts>
-        <text name="sb_loadPrompt" text="Încarcă balotul stricat" />
-        <text name="sb_loaded" text="Balot stricat încărcat: +%d l gunoi de grajd" />
-        <text name="sb_full" text="Împrăștiatorul este plin" />
         <text name="sb_loadedDrop" text="Balot stricat încărcat în împrăștiator" />
         <text name="sb_title" text="Reciclare baloți stricați" />
         <text name="sb_enabled" text="Deteriorarea baloților" />

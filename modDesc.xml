@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <modDesc descVersion="116">
     <author>FS Modding</author>
-    <version>1.0.1.0</version>
+    <version>1.1.0.0</version>
     <title>
         <en>Spoilt Bales Recycler</en>
         <de>Verdorbene Ballen Recycler</de>
@@ -43,8 +43,7 @@ FEATURES
 - No automatic pick-up: you decide when to load a bale
 
 HOW TO RECYCLE
-- Place a spoilt bale next to a manure spreader, stand close and press R when the prompt appears
-- Or lift it with a fork or telehandler and drop it above the spreader
+- Lift a spoilt bale with a fork or telehandler and drop it above a manure spreader
 
 CONSOLE COMMANDS
 sbSettings
@@ -64,8 +63,7 @@ FUNKTIONEN
 - Keine automatische Aufnahme: Du entscheidest, wann ein Ballen geladen wird
 
 SO WIRD RECYCELT
-- Verdorbenen Ballen neben einen Miststreuer legen, daneben stehen und R druecken, wenn die Anzeige erscheint
-- Oder ihn mit Gabel oder Teleskoplader anheben und ueber dem Streuer fallen lassen
+- Verdorbenen Ballen mit Gabel oder Teleskoplader anheben und ueber einem Miststreuer fallen lassen
 
 KONSOLENBEFEHLE
 sbSettings
@@ -85,8 +83,7 @@ FONCTIONNALITÉS
 - Pas de ramassage automatique : vous décidez quand charger une balle
 
 COMMENT RECYCLER
-- Posez une balle pourrie près d'un épandeur de fumier, approchez-vous et appuyez sur R quand l'indication apparaît
-- Ou soulevez-la avec une fourche ou un télescopique et lâchez-la au-dessus de l'épandeur
+- Soulevez une balle pourrie avec une fourche ou un télescopique et lâchez-la au-dessus d'un épandeur de fumier
 
 COMMANDES DE CONSOLE
 sbSettings
@@ -106,8 +103,7 @@ FONCTIONNALITÉS
 - Pas de ramassage automatique : vous décidez quand charger une balle
 
 COMMENT RECYCLER
-- Posez une balle pourrie près d'un épandeur de fumier, approchez-vous et appuyez sur R quand l'indication apparaît
-- Ou soulevez-la avec une fourche ou un télescopique et lâchez-la au-dessus de l'épandeur
+- Soulevez une balle pourrie avec une fourche ou un télescopique et lâchez-la au-dessus d'un épandeur de fumier
 
 COMMANDES DE CONSOLE
 sbSettings
@@ -127,8 +123,7 @@ CARACTERÍSTICAS
 - Sin recogida automática: tú decides cuándo cargar una paca
 
 CÓMO RECICLAR
-- Coloca una paca podrida junto a un esparcidor de estiércol, acércate y pulsa R cuando aparezca el aviso
-- O levántala con una horquilla o telescópica y suéltala sobre el esparcidor
+- Levanta una paca podrida con una horquilla o telescópica y suéltala sobre un esparcidor de estiércol
 
 COMANDOS DE CONSOLA
 sbSettings
@@ -148,8 +143,7 @@ CARACTERÍSTICAS
 - Sin recogida automática: tú decides cuándo cargar una paca
 
 CÓMO RECICLAR
-- Coloca una paca podrida junto a un esparcidor de estiércol, acércate y pulsa R cuando aparezca el aviso
-- O levántala con una horquilla o telescópica y suéltala sobre el esparcidor
+- Levanta una paca podrida con una horquilla o telescópica y suéltala sobre un esparcidor de estiércol
 
 COMANDOS DE CONSOLA
 sbSettings
@@ -169,8 +163,7 @@ CARATTERISTICHE
 - Nessun raccolto automatico: decidi tu quando caricare una balla
 
 COME RICICLARE
-- Metti una balla marcia accanto a uno spandiletame, avvicinati e premi R quando compare l'indicazione
-- Oppure sollevala con una forca o un telescopico e lasciala cadere sopra lo spandiletame
+- Solleva una balla marcia con una forca o un telescopico e lasciala cadere sopra uno spandiletame
 
 COMANDI DELLA CONSOLE
 sbSettings
@@ -190,8 +183,7 @@ FUNCIONALIDADES
 - Sem recolha automática: tu decides quando carregar um fardo
 
 COMO RECICLAR
-- Coloca um fardo podre junto a um espalhador de estrume, aproxima-te e prime R quando aparecer o aviso
-- Ou levanta-o com um garfo ou telescópica e larga-o por cima do espalhador
+- Levanta um fardo podre com um garfo ou telescópica e larga-o por cima de um espalhador de estrume
 
 COMANDOS DA CONSOLA
 sbSettings
@@ -211,8 +203,7 @@ RECURSOS
 - Sem coleta automática: você decide quando carregar um fardo
 
 COMO RECICLAR
-- Coloque um fardo podre ao lado de um distribuidor de esterco, aproxime-se e aperte R quando o aviso aparecer
-- Ou levante-o com um garfo ou manipulador telescópico e solte-o sobre o distribuidor
+- Levante um fardo podre com um garfo ou manipulador telescópico e solte-o sobre um distribuidor de esterco
 
 COMANDOS DO CONSOLE
 sbSettings
@@ -232,8 +223,7 @@ FUNCTIES
 - Geen automatisch oppakken: jij bepaalt wanneer een baal wordt geladen
 
 HOE RECYCLEN
-- Leg een bedorven baal naast een mestverspreider, ga dichtbij staan en druk op R als de melding verschijnt
-- Of til hem met een vork of verreiker op en laat hem boven de verspreider vallen
+- Til een bedorven baal met een vork of verreiker op en laat hem boven een mestverspreider vallen
 
 CONSOLEOPDRACHTEN
 sbSettings
@@ -253,8 +243,7 @@ FUNKCJE
 - Brak automatycznego zbierania: sam decydujesz, kiedy załadować balot
 
 JAK PRZERABIAĆ
-- Połóż zepsuty balot obok rozrzutnika obornika, podejdź i naciśnij R, gdy pojawi się podpowiedź
-- Albo podnieś go widłami lub ładowarką teleskopową i upuść nad rozrzutnikiem
+- Podnieś zepsuty balot widłami lub ładowarką teleskopową i upuść nad rozrzutnikiem obornika
 
 POLECENIA KONSOLI
 sbSettings
@@ -274,8 +263,7 @@ FUNKCE
 - Žádné automatické sbírání: sami rozhodujete, kdy balík naložíte
 
 JAK RECYKLOVAT
-- Položte zkažený balík vedle rozmetadla hnoje, přistupte blíž a stiskněte R, až se zobrazí nápověda
-- Nebo ho zvedněte vidlemi či teleskopickým nakladačem a pusťte nad rozmetadlo
+- Zvedněte zkažený balík vidlemi či teleskopickým nakladačem a pusťte ho nad rozmetadlo hnoje
 
 PŘÍKAZY KONZOLE
 sbSettings
@@ -295,8 +283,7 @@ FUNKCE
 - Žádné automatické sbírání: sami rozhodujete, kdy balík naložíte
 
 JAK RECYKLOVAT
-- Položte zkažený balík vedle rozmetadla hnoje, přistupte blíž a stiskněte R, až se zobrazí nápověda
-- Nebo ho zvedněte vidlemi či teleskopickým nakladačem a pusťte nad rozmetadlo
+- Zvedněte zkažený balík vidlemi či teleskopickým nakladačem a pusťte ho nad rozmetadlo hnoje
 
 PŘÍKAZY KONZOLE
 sbSettings
@@ -316,8 +303,7 @@ FUNKCIÓK
 - Nincs automatikus felvétel: te döntöd el, mikor rakod be a bálát
 
 ÚJRAHASZNOSÍTÁS
-- Tegyél egy romlott bálát egy trágyaszóró mellé, állj közel, és nyomd meg az R-t, amikor megjelenik a felirat
-- Vagy emeld meg villával vagy teleszkópos rakodóval, és ejtsd a szóró fölé
+- Emeld meg a romlott bálát villával vagy teleszkópos rakodóval, és ejtsd egy trágyaszóró fölé
 
 KONZOLPARANCSOK
 sbSettings
@@ -337,8 +323,7 @@ CARACTERISTICI
 - Fără ridicare automată: tu decizi când încarci un balot
 
 CUM SE RECICLEAZĂ
-- Pune un balot stricat lângă un împrăștiator de gunoi, apropie-te și apasă R când apare indicația
-- Sau ridică-l cu o furcă ori un telehandler și lasă-l să cadă deasupra împrăștiatorului
+- Ridică balotul stricat cu o furcă sau un telehandler și lasă-l să cadă deasupra unui împrăștiator de gunoi
 
 COMENZI DIN CONSOLĂ
 sbSettings
@@ -358,8 +343,7 @@ Logică pe server, multiplayer suportat. Setările sunt salvate în modSettings.
 - Без автоматического подбора: вы сами решаете, когда загружать тюк
 
 КАК ПЕРЕРАБОТАТЬ
-- Положите испорченный тюк рядом с разбрасывателем навоза, подойдите и нажмите R, когда появится подсказка
-- Или поднимите его вилами или телескопическим погрузчиком и отпустите над разбрасывателем
+- Поднимите испорченный тюк вилами или телескопическим погрузчиком и отпустите над разбрасывателем навоза
 
 КОМАНДЫ КОНСОЛИ
 sbSettings
@@ -379,8 +363,7 @@ sbChance STRAW|HAY|GRASS <0-100>
 - Без автоматичного підбору: ви самі вирішуєте, коли завантажувати тюк
 
 ЯК ПЕРЕРОБИТИ
-- Покладіть зіпсований тюк біля розкидача гною, підійдіть і натисніть R, коли з'явиться підказка
-- Або підніміть його вилами чи телескопічним навантажувачем і відпустіть над розкидачем
+- Підніміть зіпсований тюк вилами чи телескопічним навантажувачем і відпустіть над розкидачем гною
 
 КОМАНДИ КОНСОЛІ
 sbSettings
@@ -400,8 +383,7 @@ sbChance STRAW|HAY|GRASS <0-100>
 - Otomatik toplama yok: balyayı ne zaman yükleyeceğine sen karar verirsin
 
 NASIL DÖNÜŞTÜRÜLÜR
-- Bozulmuş bir balyayı gübre dağıtıcının yanına koyun, yaklaşın ve ipucu göründüğünde R tuşuna basın
-- Ya da çatal veya teleskopik yükleyiciyle kaldırıp dağıtıcının üzerine bırakın
+- Bozulmuş balyayı çatal veya teleskopik yükleyiciyle kaldırıp gübre dağıtıcının üzerine bırakın
 
 KONSOL KOMUTLARI
 sbSettings
@@ -421,8 +403,7 @@ FUNKTIONER
 - Ingen automatisk opsamling: du bestemmer, hvornår en balle lastes
 
 SÅDAN GENBRUGER DU
-- Placér en fordærvet balle ved siden af en gødningsspreder, stå tæt på og tryk på R, når vejledningen vises
-- Eller løft den med en gaffel eller teleskoplæsser og slip den over spreder
+- Løft en fordærvet balle med en gaffel eller teleskoplæsser og slip den over en gødningsspreder
 
 KONSOLKOMMANDOER
 sbSettings
@@ -442,8 +423,7 @@ FUNKSJONER
 - Ingen automatisk opplasting: du bestemmer når en ball lastes
 
 SLIK GJENVINNER DU
-- Plasser en bedervet ball ved siden av en gjødselspreder, stå nær og trykk R når veiledningen vises
-- Eller løft den med gaffel eller teleskoplaster og slipp den over spreder
+- Løft en bedervet ball med gaffel eller teleskoplaster og slipp den over en gjødselspreder
 
 KONSOLLKOMMANDOER
 sbSettings
@@ -463,8 +443,7 @@ FUNKTIONER
 - Ingen automatisk upplockning: du bestämmer när en bal lastas
 
 SÅ ÅTERVINNER DU
-- Placera en förstörd bal bredvid en gödselspridare, stå nära och tryck på R när anvisningen visas
-- Eller lyft den med gaffel eller teleskoplastare och släpp den över spridaren
+- Lyft en förstörd bal med gaffel eller teleskoplastare och släpp den över en gödselspridare
 
 KONSOLKOMMANDON
 sbSettings
@@ -484,8 +463,7 @@ OMINAISUUDET
 - Ei automaattista poimintaa: päätät itse, milloin paali ladataan
 
 NÄIN KIERRÄTÄT
-- Aseta pilaantunut paali lannanlevittimen viereen, mene lähelle ja paina R, kun vihje ilmestyy
-- Tai nosta se haarukalla tai teleskooppilastaajalla ja pudota levittimen päälle
+- Nosta pilaantunut paali haarukalla tai teleskooppilastaajalla ja pudota lannanlevittimen päälle
 
 KONSOLIKOMENNOT
 sbSettings
@@ -505,8 +483,7 @@ FITUR
 - Tidak ada pengambilan otomatis: Anda yang menentukan kapan bal dimuat
 
 CARA MENDAUR ULANG
-- Letakkan bal busuk di samping penebar pupuk kandang, dekati dan tekan R saat petunjuk muncul
-- Atau angkat dengan garpu atau telehandler lalu jatuhkan di atas penebar
+- Angkat bal busuk dengan garpu atau telehandler lalu jatuhkan di atas penebar pupuk kandang
 
 PERINTAH KONSOL
 sbSettings
@@ -526,8 +503,7 @@ TÍNH NĂNG
 - Không tự động nhặt: bạn quyết định khi nào nạp bó
 
 CÁCH TÁI CHẾ
-- Đặt bó hỏng cạnh máy rải phân chuồng, lại gần và nhấn R khi gợi ý xuất hiện
-- Hoặc nâng bằng càng hoặc xe nâng tay dài rồi thả lên trên máy rải
+- Nâng bó hỏng bằng càng hoặc xe nâng tay dài rồi thả lên trên máy rải phân chuồng
 
 LỆNH CONSOLE
 sbSettings
@@ -547,8 +523,7 @@ Logic phía máy chủ, hỗ trợ nhiều người chơi. Cài đặt được 
 - 自動回収はありません。ベールを積み込むタイミングはプレイヤーが決めます
 
 リサイクル方法
-- 傷んだベールを堆肥散布機の横に置き、近づいて表示が出たらRキーを押します
-- またはフォークやテレハンドラーで持ち上げ、散布機の上に落とします
+- 傷んだベールをフォークやテレハンドラーで持ち上げ、堆肥散布機の上に落とします
 
 コンソールコマンド
 sbSettings
@@ -568,8 +543,7 @@ sbChance STRAW|HAY|GRASS <0-100>
 - 자동 수거 없음: 베일을 언제 실을지 직접 결정합니다
 
 재활용 방법
-- 상한 베일을 퇴비 살포기 옆에 두고 가까이 가서 안내가 표시되면 R 키를 누릅니다
-- 또는 포크나 텔레핸들러로 들어 올려 살포기 위에 떨어뜨립니다
+- 상한 베일을 포크나 텔레핸들러로 들어 올려 퇴비 살포기 위에 떨어뜨립니다
 
 콘솔 명령어
 sbSettings
@@ -589,8 +563,7 @@ sbChance STRAW|HAY|GRASS <0-100>
 - 不會自動撿取：由你決定何時裝載草捆
 
 回收方式
-- 將腐壞草捆放在堆肥撒肥機旁，靠近後在提示出現時按 R 鍵
-- 或用叉子或伸縮臂裝載機舉起，並從撒肥機上方放下
+- 用叉子或伸縮臂裝載機舉起腐壞草捆，並從堆肥撒肥機上方放下
 
 控制台指令
 sbSettings

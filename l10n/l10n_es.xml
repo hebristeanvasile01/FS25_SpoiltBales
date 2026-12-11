@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <l10n>
     <texts>
-        <text name="sb_loadPrompt" text="Cargar paca podrida" />
-        <text name="sb_loaded" text="Paca podrida cargada: +%d l de estiércol" />
-        <text name="sb_full" text="El esparcidor está lleno" />
         <text name="sb_loadedDrop" text="Paca podrida cargada en el esparcidor" />
         <text name="sb_title" text="Reciclaje de pacas podridas" />
         <text name="sb_enabled" text="Deterioro de pacas" />

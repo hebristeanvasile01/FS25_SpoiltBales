@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <l10n>
     <texts>
-        <text name="sb_loadPrompt" text="傷んだベールを積み込む" />
-        <text name="sb_loaded" text="傷んだベールを積み込みました: 堆肥 +%d L" />
-        <text name="sb_full" text="スプレッダーが満杯です" />
         <text name="sb_loadedDrop" text="傷んだベールをスプレッダーに積み込みました" />
         <text name="sb_title" text="傷んだベールのリサイクル" />
         <text name="sb_enabled" text="ベールの劣化" />

@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <l10n>
     <texts>
-        <text name="sb_loadPrompt" text="Załaduj zepsuty balot" />
-        <text name="sb_loaded" text="Załadowano zepsuty balot: +%d l obornika" />
-        <text name="sb_full" text="Rozrzutnik jest pełny" />
         <text name="sb_loadedDrop" text="Zepsuty balot załadowany do rozrzutnika" />
         <text name="sb_title" text="Recykling zepsutych balotów" />
         <text name="sb_enabled" text="Psucie się balotów" />

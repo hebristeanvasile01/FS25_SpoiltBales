@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <l10n>
     <texts>
-        <text name="sb_loadPrompt" text="Romlott bála berakása" />
-        <text name="sb_loaded" text="Romlott bála berakva: +%d l trágya" />
-        <text name="sb_full" text="A szóró tele van" />
         <text name="sb_loadedDrop" text="Romlott bála a szóróba rakva" />
         <text name="sb_title" text="Romlott bálák újrahasznosítása" />
         <text name="sb_enabled" text="Bálaromlás" />

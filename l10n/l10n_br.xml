@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <l10n>
     <texts>
-        <text name="sb_loadPrompt" text="Carregar fardo podre" />
-        <text name="sb_loaded" text="Fardo podre carregado: +%d l de esterco" />
-        <text name="sb_full" text="O distribuidor está cheio" />
         <text name="sb_loadedDrop" text="Fardo podre carregado no distribuidor" />
         <text name="sb_title" text="Reciclagem de fardos podres" />
         <text name="sb_enabled" text="Deterioração de fardos" />

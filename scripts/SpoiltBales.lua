@@ -11,7 +11,6 @@ SpoiltBales.immune = {}
 SpoiltBales.dropTicks = {}
 SpoiltBales.DROP_HEIGHT = 1.5
 SpoiltBales.DROP_RANGE = 1.8
-SpoiltBales.PLAYER_RANGE = 4
 SpoiltBales.spoilt = {}             -- [bale] = true
 SpoiltBales.timer = 0
 
@@ -266,73 +265,6 @@ function SpoiltBales:transfer(b, v)
     return true, liters
 end
 
--- nearest spoilt bale to the player that lies next to a spreader
-function SpoiltBales:findPair()
-    local pl = g_localPlayer
-    if pl == nil or pl.rootNode == nil then return nil end
-    local px, _, pz = getWorldTranslation(pl.rootNode)
-    local spreaders
-    local bestB, bestV, bestD
-    for _, b in ipairs(self:getBales()) do
-        if self.spoilt[b] and b.nodeId ~= nil then
-            local bx, _, bz = getWorldTranslation(b.nodeId)
-            local d = MathUtil.vector2Length(bx - px, bz - pz)
-            if d <= self.PLAYER_RANGE and (bestD == nil or d < bestD) then
-                spreaders = spreaders or self:getSpreaders()
-                for _, v in ipairs(spreaders) do
-                    local vx, _, vz = getWorldTranslation(v.rootNode)
-                    if MathUtil.vector2Length(bx - vx, bz - vz) <= self.RANGE and self:findManureUnit(v) ~= nil then
-                        bestB, bestV, bestD = b, v, d
-                        break
-                    end
-                end
-            end
-        end
-    end
-    return bestB, bestV
-end
-
--- R (ACTIVATE_OBJECT) on foot, only while the prompt is shown
-function SpoiltBales:onActionLoad()
-    if g_currentMission == nil or not g_currentMission:getIsServer() then return end
-    local b, v = SpoiltBales:findPair()
-    if b == nil then return end
-    local ok, info = SpoiltBales:transfer(b, v)
-    if ok then
-        SpoiltBales:notify(string.format(g_i18n:getText("sb_loaded"), info))
-    elseif info == "full" then
-        SpoiltBales:notify(g_i18n:getText("sb_full"))
-    end
-end
-
-function SpoiltBales.registerActionEvents(playerInput)
-    if playerInput == nil or playerInput.player == nil or not playerInput.player.isOwner then return end
-    local action = InputAction.ACTIVATE_OBJECT
-    if action == nil then return end
-    g_inputBinding:beginActionEventsModification(PlayerInputComponent.INPUT_CONTEXT_NAME)
-    local valid, eventId = g_inputBinding:registerActionEvent(action, SpoiltBales, SpoiltBales.onActionLoad, false, true, false, true, nil, true)
-    if valid and eventId ~= nil then
-        SpoiltBales.eventId = eventId
-        g_inputBinding:setActionEventText(eventId, g_i18n:getText("sb_loadPrompt"))
-        g_inputBinding:setActionEventTextVisibility(eventId, true)
-        g_inputBinding:setActionEventActive(eventId, false)
-    end
-    g_inputBinding:endActionEventsModification()
-end
-
-function SpoiltBales.unregisterActionEvents(playerInput)
-    if playerInput == nil or playerInput.player == nil or not playerInput.player.isOwner then return end
-    g_inputBinding:beginActionEventsModification(PlayerInputComponent.INPUT_CONTEXT_NAME)
-    g_inputBinding:removeActionEventsByTarget(SpoiltBales)
-    g_inputBinding:endActionEventsModification()
-    SpoiltBales.eventId = nil
-end
-
-if PlayerInputComponent ~= nil and PlayerInputComponent.registerActionEvents ~= nil then
-    PlayerInputComponent.registerActionEvents = Utils.appendedFunction(PlayerInputComponent.registerActionEvents, SpoiltBales.registerActionEvents)
-    PlayerInputComponent.unregisterActionEvents = Utils.appendedFunction(PlayerInputComponent.unregisterActionEvents, SpoiltBales.unregisterActionEvents)
-end
-
 -- bale released over the spreader box (fork / telehandler): load it
 function SpoiltBales.isHeld(b)
     if b.mountObject ~= nil or b.dynamicMountObject ~= nil or b.dynamicMountJointIndex ~= nil then return true end
@@ -422,10 +354,6 @@ function SpoiltBales:update(dt)
             self:applyLook(b, 1)
         end)
         if not ok then log("error: %s", tostring(err)) end
-    end
-    if SpoiltBales.eventId ~= nil then
-        local b = self:findPair()
-        g_inputBinding:setActionEventActive(SpoiltBales.eventId, b ~= nil)
     end
     if next(self.spoilt) ~= nil then self:checkDropped(self:getSpreaders()) end
     -- drop deleted bales

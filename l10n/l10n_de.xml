@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <l10n>
     <texts>
-        <text name="sb_loadPrompt" text="Verdorbenen Ballen laden" />
-        <text name="sb_loaded" text="Verdorbener Ballen geladen: +%d l Mist" />
-        <text name="sb_full" text="Streuer ist voll" />
         <text name="sb_loadedDrop" text="Verdorbener Ballen in den Streuer geladen" />
         <text name="sb_title" text="Verdorbene Ballen Recycler" />
         <text name="sb_enabled" text="Ballenverfall" />

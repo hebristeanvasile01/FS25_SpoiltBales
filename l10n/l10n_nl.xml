@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <l10n>
     <texts>
-        <text name="sb_loadPrompt" text="Bedorven baal laden" />
-        <text name="sb_loaded" text="Bedorven baal geladen: +%d l mest" />
-        <text name="sb_full" text="De strooier is vol" />
         <text name="sb_loadedDrop" text="Bedorven baal in de strooier geladen" />
         <text name="sb_title" text="Bedorven balen recycler" />
         <text name="sb_enabled" text="Balenverval" />

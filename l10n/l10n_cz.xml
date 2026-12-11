@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <l10n>
     <texts>
-        <text name="sb_loadPrompt" text="Naložit zkažený balík" />
-        <text name="sb_loaded" text="Zkažený balík naložen: +%d l hnoje" />
-        <text name="sb_full" text="Rozmetadlo je plné" />
         <text name="sb_loadedDrop" text="Zkažený balík naložen do rozmetadla" />
         <text name="sb_title" text="Recyklace zkažených balíků" />
         <text name="sb_enabled" text="Kažení balíků" />

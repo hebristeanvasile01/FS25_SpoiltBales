@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <l10n>
     <texts>
-        <text name="sb_loadPrompt" text="Last bedervet ball" />
-        <text name="sb_loaded" text="Bedervet ball lastet: +%d l gjødsel" />
-        <text name="sb_full" text="Spreder er full" />
         <text name="sb_loadedDrop" text="Bedervet ball lastet i spreder" />
         <text name="sb_title" text="Gjenvinning av bedervede baller" />
         <text name="sb_enabled" text="Forfall av baller" />

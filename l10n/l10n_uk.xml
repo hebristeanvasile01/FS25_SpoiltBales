@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <l10n>
     <texts>
-        <text name="sb_loadPrompt" text="Завантажити зіпсований тюк" />
-        <text name="sb_loaded" text="Зіпсований тюк завантажено: +%d л гною" />
-        <text name="sb_full" text="Розкидач повний" />
         <text name="sb_loadedDrop" text="Зіпсований тюк завантажено в розкидач" />
         <text name="sb_title" text="Переробка зіпсованих тюків" />
         <text name="sb_enabled" text="Псування тюків" />

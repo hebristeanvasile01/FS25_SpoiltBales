@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <l10n>
     <texts>
-        <text name="sb_loadPrompt" text="Bozulmuş balyayı yükle" />
-        <text name="sb_loaded" text="Bozulmuş balya yüklendi: +%d l gübre" />
-        <text name="sb_full" text="Gübre dağıtıcı dolu" />
         <text name="sb_loadedDrop" text="Bozulmuş balya gübre dağıtıcıya yüklendi" />
         <text name="sb_title" text="Bozulmuş Balya Geri Dönüşümü" />
         <text name="sb_enabled" text="Balya bozulması" />
